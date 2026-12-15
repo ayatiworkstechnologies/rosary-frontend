@@ -685,6 +685,7 @@ const requestedStudentId =
         <div>
 
           <label
+            htmlFor="attendance-select-child"
 
             className="
 
@@ -709,6 +710,7 @@ const requestedStudentId =
           <div className="relative">
 
             <select
+              id="attendance-select-child"
 
               value={
 
@@ -833,6 +835,7 @@ const requestedStudentId =
         <div>
 
           <label
+            htmlFor="attendance-select-month"
 
             className="
 
@@ -855,6 +858,7 @@ const requestedStudentId =
           </label>
 
           <input
+            id="attendance-select-month"
 
             type="month"
 
@@ -1392,6 +1396,7 @@ const requestedStudentId =
                 />
 
                 <input
+                  aria-label="Search attendance"
 
                   value={
 

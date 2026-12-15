@@ -443,13 +443,14 @@ export default function TeacherAttendancePage() {
         {/* CLASS */}
         <div>
 
-          <label className="mb-2 block text-xs font-semibold text-[#0B3A67]">
+          <label htmlFor="attendance-select-class" className="mb-2 block text-xs font-semibold text-[#0B3A67]">
             Select Class
           </label>
 
           <div className="relative">
 
             <select
+              id="attendance-select-class"
               value={selectedClassId}
               onChange={(event) =>
                 setSelectedClassId(
@@ -506,11 +507,12 @@ export default function TeacherAttendancePage() {
         {/* DATE */}
         <div>
 
-          <label className="mb-2 block text-xs font-semibold text-[#0B3A67]">
+          <label htmlFor="attendance-attendance-date" className="mb-2 block text-xs font-semibold text-[#0B3A67]">
             Attendance Date
           </label>
 
           <input
+            id="attendance-attendance-date"
             type="date"
             value={attendanceDate}
             onChange={(event) =>
@@ -671,6 +673,7 @@ export default function TeacherAttendancePage() {
             />
 
             <input
+              aria-label="Search students"
               value={search}
               onChange={(event) =>
                 setSearch(

@@ -253,11 +253,12 @@ export default function AddCircularPage() {
           )}
 
           <div>
-            <label className="mb-2 block text-sm font-semibold text-gray-700">
+            <label htmlFor="circular-title" className="mb-2 block text-sm font-semibold text-gray-700">
               Title *
             </label>
 
             <input
+              id="circular-title"
               name="title"
               value={form.title}
               onChange={handleChange}
@@ -268,11 +269,12 @@ export default function AddCircularPage() {
 
           <div className="grid gap-5 md:grid-cols-2">
             <div>
-              <label className="mb-2 block text-sm font-semibold text-gray-700">
+              <label htmlFor="circular-category" className="mb-2 block text-sm font-semibold text-gray-700">
                 Category *
               </label>
 
               <input
+                id="circular-category"
                 name="category"
                 value={form.category}
                 onChange={handleChange}
@@ -282,11 +284,12 @@ export default function AddCircularPage() {
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-semibold text-gray-700">
+              <label htmlFor="circular-published-date" className="mb-2 block text-sm font-semibold text-gray-700">
                 Published Date *
               </label>
 
               <input
+                id="circular-published-date"
                 type="date"
                 name="published_date"
                 value={
@@ -299,11 +302,12 @@ export default function AddCircularPage() {
           </div>
 
           <div>
-            <label className="mb-2 block text-sm font-semibold text-gray-700">
+            <label htmlFor="circular-description" className="mb-2 block text-sm font-semibold text-gray-700">
               Description *
             </label>
 
             <textarea
+              id="circular-description"
               name="description"
               value={
                 form.description
@@ -317,11 +321,12 @@ export default function AddCircularPage() {
 
           <div className="grid gap-5 md:grid-cols-2">
             <div>
-              <label className="mb-2 block text-sm font-semibold text-gray-700">
+              <label htmlFor="circular-audience" className="mb-2 block text-sm font-semibold text-gray-700">
                 Audience *
               </label>
 
               <select
+                id="circular-audience"
                 name="audience"
                 value={form.audience}
                 onChange={handleChange}
@@ -348,11 +353,12 @@ export default function AddCircularPage() {
             {form.audience ===
               "CLASS" && (
               <div>
-                <label className="mb-2 block text-sm font-semibold text-gray-700">
+                <label htmlFor="circular-class" className="mb-2 block text-sm font-semibold text-gray-700">
                   Class *
                 </label>
 
                 <select
+                  id="circular-class"
                   name="class_id"
                   value={
                     form.class_id
@@ -399,11 +405,12 @@ export default function AddCircularPage() {
           </div>
 
           <div>
-            <label className="mb-2 block text-sm font-semibold text-gray-700">
+            <label htmlFor="circular-attachment-url" className="mb-2 block text-sm font-semibold text-gray-700">
               Attachment URL
             </label>
 
             <input
+              id="circular-attachment-url"
               name="attachment_url"
               value={
                 form.attachment_url

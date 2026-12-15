@@ -552,6 +552,7 @@ export default function AdminFeesPage() {
             />
 
             <input
+              aria-label="Search fees"
               value={search}
               onChange={(e) =>
                 setSearch(
@@ -566,6 +567,7 @@ export default function AdminFeesPage() {
 
 
           <select
+            aria-label="Filter by payment status"
             value={
               paymentStatusFilter
             }
@@ -600,6 +602,7 @@ export default function AdminFeesPage() {
 
 
           <select
+            aria-label="Filter by status"
             value={
               activeStatusFilter
             }

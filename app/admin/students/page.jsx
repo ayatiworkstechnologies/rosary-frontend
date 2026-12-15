@@ -517,6 +517,7 @@ export default function AdminStudentsPage() {
             />
 
             <input
+              aria-label="Search students"
               type="text"
               value={search}
               onChange={
@@ -536,6 +537,7 @@ export default function AdminStudentsPage() {
             />
 
             <select
+              aria-label="Filter by class"
               value={
                 classFilter
               }
@@ -579,6 +581,7 @@ export default function AdminStudentsPage() {
           {/* Status */}
 
           <select
+            aria-label="Filter by status"
             value={
               statusFilter
             }
@@ -945,6 +948,7 @@ export default function AdminStudentsPage() {
             </span>
 
             <select
+              aria-label="Rows per page"
               value={
                 pageSize
               }

@@ -810,6 +810,7 @@ export default function ParentDashboardPage() {
 
 
             <label
+              htmlFor="dashboard-select-child"
 
               className="
 
@@ -848,6 +849,7 @@ export default function ParentDashboardPage() {
 
 
               <select
+                id="dashboard-select-child"
 
                 value={
 

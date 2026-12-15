@@ -4,6 +4,7 @@ import { useSearchParams } from "next/navigation";
 
 import {
   useEffect,
+  useId,
   useMemo,
   useState,
 } from "react";
@@ -975,6 +976,7 @@ export default function TeacherResultsPage() {
         <div>
 
           <label
+            htmlFor="results-subject"
             className="
               mb-2
               block
@@ -987,6 +989,7 @@ export default function TeacherResultsPage() {
           </label>
 
           <input
+            id="results-subject"
             type="text"
             value={subject}
             onChange={(
@@ -1214,6 +1217,7 @@ export default function TeacherResultsPage() {
             />
 
             <input
+              aria-label="Search students"
               type="text"
               value={search}
               onChange={(
@@ -1549,6 +1553,7 @@ function ResultRow({
 
       <MarksInput
         label="Max Marks"
+        studentName={student.full_name}
         value={
           student.max_marks
         }
@@ -1566,6 +1571,7 @@ function ResultRow({
 
       <MarksInput
         label="Obtained Marks"
+        studentName={student.full_name}
         value={
           student.obtained_marks
         }
@@ -1645,6 +1651,7 @@ function ResultRow({
         </p>
 
         <input
+          aria-label={`Remarks for ${student.full_name}`}
           type="text"
           value={
             student.remarks ||
@@ -1708,6 +1715,7 @@ function ResultRow({
 
 function MarksInput({
   label,
+  studentName,
   value,
   onChange,
   error = false,
@@ -1730,6 +1738,7 @@ function MarksInput({
       </p>
 
       <input
+        aria-label={`${label} for ${studentName}`}
         type="number"
         min="0"
         step="0.01"
@@ -1780,10 +1789,12 @@ function SelectField({
   children,
   disabled = false,
 }) {
+  const fieldId = useId();
   return (
     <div>
 
       <label
+        htmlFor={fieldId}
         className="
           mb-2
           block
@@ -1802,6 +1813,7 @@ function SelectField({
       >
 
         <select
+          id={fieldId}
           value={value}
           onChange={
             onChange

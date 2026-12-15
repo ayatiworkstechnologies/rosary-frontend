@@ -503,6 +503,7 @@ export default function ParentFeesPage() {
         >
 
           <label
+            htmlFor="fees-select-child"
 
             className="
 
@@ -537,6 +538,7 @@ export default function ParentFeesPage() {
           >
 
             <select
+              id="fees-select-child"
 
               value={
 

@@ -150,3 +150,76 @@ test.describe("BUG-03 student date of birth", () => {
     ).toBeVisible();
   });
 });
+
+test.describe("BUG-08 accessible form controls", () => {
+  const PAGES = {
+    admin: ["/admin/students", "/admin/fees", "/admin/circulars/add"],
+    teacher: ["/teacher/attendance", "/teacher/results"],
+    parent: ["/parent/dashboard", "/parent/fees", "/parent/results", "/parent/attendance"],
+  };
+
+  for (const [role, paths] of Object.entries(PAGES)) {
+    test(`${role} pages name every control and show focus`, async ({ page }) => {
+      await enforceLocalOnly(page);
+      await login(page, role, role);
+      for (const path of paths) {
+        await page.goto(path);
+        const selects = page.locator("main select:visible");
+        await expect(selects.first(), path).toBeVisible();
+
+        // A placeholder or title alone does not count as a name here.
+        const unnamed = await page
+          .locator("main :is(select, textarea, input:not([type=hidden])):visible")
+          .evaluateAll((controls) =>
+            controls
+              .filter((el) => !el.labels.length && !el.getAttribute("aria-label")?.trim())
+              .map((el) => el.outerHTML.slice(0, 120))
+          );
+        expect(unnamed, path).toEqual([]);
+
+        const duplicateIds = await page.evaluate(() => {
+          const ids = [...document.querySelectorAll("[id]")].map((el) => el.id);
+          return ids.filter((id, index) => ids.indexOf(id) !== index);
+        });
+        expect(duplicateIds, path).toEqual([]);
+
+        const select = selects.first();
+        const border = () => select.evaluate((el) => getComputedStyle(el).borderColor);
+        const idle = await border();
+        await select.focus();
+        await expect(select).toBeFocused();
+        await expect.poll(border, { message: `${path} focus border` }).not.toBe(idle);
+      }
+    });
+  }
+
+  test("filters are reachable in order with the keyboard", async ({ page }) => {
+    await enforceLocalOnly(page);
+    await login(page, "admin", "admin");
+    await page.goto("/admin/students");
+    await expect(page.getByText("TESTADM1").first()).toBeVisible();
+    await page.getByLabel("Search students").focus();
+    await page.keyboard.press("Tab");
+    await expect(page.getByLabel("Filter by class")).toBeFocused();
+    await page.keyboard.press("Tab");
+    await expect(page.getByLabel("Filter by status")).toBeFocused();
+  });
+
+  test("circular form can be completed and submitted by label", async ({ page }) => {
+    const title = `E2E Circular ${Date.now()}`;
+    await enforceLocalOnly(page);
+    await login(page, "admin", "admin");
+    autoDialog(page);
+    await page.goto("/admin/circulars/add");
+    await page.getByLabel("Title *").fill(title);
+    await page.getByLabel("Category *").fill("General");
+    await page.getByLabel("Published Date *").fill("2026-12-01");
+    await page.getByLabel("Description *").fill("Synthetic circular");
+    await page.getByLabel("Audience *").selectOption("TEACHER");
+    const saved = page.waitForResponse(
+      (r) => r.request().method() === "POST" && r.url().endsWith("/admin/circulars")
+    );
+    await page.getByRole("button", { name: "Publish Circular" }).click();
+    expect((await saved).status()).toBe(201);
+  });
+});

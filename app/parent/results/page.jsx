@@ -6,6 +6,8 @@ import {
 
   useEffect,
 
+  useId,
+
   useState,
 
 } from "react";
@@ -1772,12 +1774,14 @@ function SelectField({
   children,
 
 }) {
+  const fieldId = useId();
 
   return (
 
     <div>
 
       <label
+        htmlFor={fieldId}
 
         className="
 
@@ -1810,6 +1814,7 @@ function SelectField({
       >
 
         <select
+          id={fieldId}
 
           value={value}
 
