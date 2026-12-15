@@ -25,6 +25,19 @@ function getHeaders() {
   };
 }
 
+// Validation errors arrive as a list of { msg } objects.
+function getErrorDetail(data) {
+  if (Array.isArray(data?.detail)) {
+    return data.detail
+      .map((item) =>
+        item.msg.replace(/^Value error, /, "")
+      )
+      .join(". ");
+  }
+
+  return data?.detail;
+}
+
 async function handleResponse(
   response,
   fallbackMessage
@@ -35,7 +48,7 @@ async function handleResponse(
 
   if (!response.ok) {
     throw new Error(
-      data?.detail ||
+      getErrorDetail(data) ||
         data?.message ||
         fallbackMessage
     );

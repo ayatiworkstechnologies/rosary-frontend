@@ -126,3 +126,27 @@ test.describe("BUG-05 forgot password", () => {
     await expect(page).toHaveURL(/\/login$/);
   });
 });
+
+test.describe("BUG-03 student date of birth", () => {
+  test("future date is blocked in the form and explained by the API", async ({ page }) => {
+    await enforceLocalOnly(page);
+    await login(page, "admin", "admin");
+    await page.goto("/admin/students/add");
+
+    const dob = page.locator('input[name="date_of_birth"]');
+    await page.locator('input[name="admission_no"]').fill(`DOBE2E${Date.now()}`);
+    await page.locator('input[name="full_name"]').fill("Dob Student");
+    await dob.fill("2099-01-01");
+    expect(await dob.evaluate((el) => el.validity.rangeOverflow)).toBe(true);
+    await dob.fill("1015-06-01");
+    expect(await dob.evaluate((el) => el.validity.rangeUnderflow)).toBe(true);
+
+    // Bypass the browser check to prove the API message is readable too.
+    await dob.evaluate((el) => el.form.setAttribute("novalidate", ""));
+    await dob.fill("2099-01-01");
+    await page.getByRole("button", { name: /Save|Create|Add/ }).last().click();
+    await expect(
+      page.getByText("Date of birth must be a past date, not before 01-01-1900")
+    ).toBeVisible();
+  });
+});

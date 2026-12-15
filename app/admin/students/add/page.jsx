@@ -17,6 +17,11 @@ import {
 } from "@/services/adminStudentService";
 
 import {
+  EARLIEST_DATE_OF_BIRTH,
+  latestDateOfBirth,
+} from "@/lib/date-of-birth";
+
+import {
   getAdminClasses,
 } from "@/services/adminClassService";
 
@@ -347,10 +352,11 @@ export default function AddAdminStudentPage() {
                 onChange={
                   handleChange
                 }
+                min={
+                  EARLIEST_DATE_OF_BIRTH
+                }
                 max={
-                  new Date()
-                    .toISOString()
-                    .split("T")[0]
+                  latestDateOfBirth()
                 }
                 required
                 className="h-12 w-full rounded-xl border border-gray-200 px-4 text-sm outline-none focus:border-[#0075FF]"
