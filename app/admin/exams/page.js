@@ -1,10 +1,16 @@
 "use client";
 
 import {
+  Suspense,
   useEffect,
   useMemo,
   useState,
 } from "react";
+
+import {
+  useRouter,
+  useSearchParams,
+} from "next/navigation";
 
 import {
   CalendarDays,
@@ -48,6 +54,22 @@ const DEFAULT_PAGE_SIZE = 20;
 // ======================================================
 
 export default function AdminExamsPage() {
+  return (
+    <Suspense fallback={null}>
+      <AdminExamsContent />
+    </Suspense>
+  );
+}
+
+function AdminExamsContent() {
+  const router = useRouter();
+
+  // "/admin/exams?create=1" (dashboard quick action) opens the create dialog.
+  const createRequested =
+    useSearchParams().get(
+      "create"
+    ) === "1";
+
   const [
     exams,
     setExams,
@@ -96,7 +118,17 @@ export default function AdminExamsPage() {
   const [
     modalOpen,
     setModalOpen,
-  ] = useState(false);
+  ] = useState(createRequested);
+
+  // Clear the request so a refresh does not reopen the dialog.
+  useEffect(() => {
+    if (createRequested) {
+      router.replace(
+        "/admin/exams",
+        { scroll: false }
+      );
+    }
+  }, [createRequested, router]);
 
   const [
     editingExam,

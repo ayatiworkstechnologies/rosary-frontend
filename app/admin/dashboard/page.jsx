@@ -395,7 +395,7 @@ export default function AdminDashboardPage() {
               description: "Publish announcement",
             },
             {
-              href: "/admin/exams/add",
+              href: "/admin/exams?create=1",
               icon: ClipboardPlus,
               title: "Create Exam",
               description: "Schedule examination",

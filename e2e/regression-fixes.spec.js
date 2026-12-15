@@ -61,3 +61,51 @@ test.describe("BUG-01 admin account protection", () => {
     await expect(row).toHaveCount(0);
   });
 });
+
+test.describe("BUG-04 dashboard Create Exam action", () => {
+  // The teacher schedule page preselects the newest exam, so leave none behind.
+  test.afterEach(async ({ request }) => {
+    const ctx = await backendContext(request, "admin");
+    const url = `${LOCAL_BACKEND}/api/v1/admin/exams`;
+    const list = await request.get(`${url}?page_size=100`, { headers: ctx.headers });
+    for (const exam of (await list.json()).data) {
+      if (exam.name.startsWith("E2E Exam ")) {
+        const removed = await request.delete(`${url}/${exam.id}`, { headers: ctx.headers });
+        expect(removed.ok()).toBeTruthy();
+      }
+    }
+  });
+
+  test("opens the exam dialog and creates an exam", async ({ page }) => {
+    const failures = [];
+    page.on("response", (response) => {
+      if (response.status() >= 400) {
+        failures.push(`${response.status()} ${response.url()}`);
+      }
+    });
+
+    await enforceLocalOnly(page);
+    await login(page, "admin", "admin");
+    await page.goto("/admin/dashboard");
+    // The broken link left a prefetch pending, so this never settled before.
+    await page.waitForLoadState("networkidle", { timeout: 20_000 });
+
+    await page.getByRole("link", { name: /Create Exam/ }).click();
+    await expect(page).toHaveURL(/\/admin\/exams$/);
+    await expect(page.getByRole("button", { name: "Save Exam" })).toBeVisible();
+
+    const name = `E2E Exam ${Date.now()}`;
+    await page.locator('input[name="name"]').fill(name);
+    await page.locator('input[name="start_date"]').fill("2027-03-01");
+    await page.locator('input[name="end_date"]').fill("2027-03-10");
+    await page.getByRole("button", { name: "Save Exam" }).click();
+    await expect(page.getByText("Exam created successfully.")).toBeVisible();
+    await expect(page.getByText(name).first()).toBeVisible();
+
+    // A refresh shows the list, not the dialog again.
+    await page.reload();
+    await expect(page.getByText(name).first()).toBeVisible();
+    await expect(page.getByRole("button", { name: "Save Exam" })).toHaveCount(0);
+    expect(failures).toEqual([]);
+  });
+});
