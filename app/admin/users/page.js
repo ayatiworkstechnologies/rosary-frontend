@@ -25,6 +25,7 @@ import {
   createAdminUser,
   deleteAdminUser,
   getAdminUsers,
+  getCurrentUserId,
   resetAdminUserPassword,
   updateAdminUser,
   updateAdminUserStatus,
@@ -49,6 +50,12 @@ const EMPTY_FORM = {
 
 export default function AdminUsersPage() {
   const [users, setUsers] = useState([]);
+
+  // Admins cannot remove their own access; the API enforces this too.
+  const [
+    currentUserId,
+    setCurrentUserId,
+  ] = useState(null);
 
   const [loading, setLoading] =
     useState(true);
@@ -217,6 +224,10 @@ export default function AdminUsersPage() {
 
           const userList =
             normalizeUsers(data);
+
+          setCurrentUserId(
+            getCurrentUserId()
+          );
 
           setUsers(userList);
 
@@ -424,6 +435,11 @@ export default function AdminUsersPage() {
 
     setModalOpen(true);
   };
+
+  const editingSelf =
+    editingUser !== null &&
+    editingUser.id ===
+      currentUserId;
 
   // ======================================================
   // CLOSE MODAL
@@ -1080,6 +1096,10 @@ export default function AdminUsersPage() {
                               ""
                           ).toUpperCase();
 
+                        const isSelf =
+                          user.id ===
+                          currentUserId;
+
                         return (
                           <tr
                             key={
@@ -1136,7 +1156,15 @@ export default function AdminUsersPage() {
                                     user
                                   )
                                 }
-                                className={`rounded-full px-3 py-1.5 text-xs font-bold transition ${
+                                disabled={
+                                  isSelf
+                                }
+                                title={
+                                  isSelf
+                                    ? "You cannot deactivate your own account"
+                                    : undefined
+                                }
+                                className={`rounded-full px-3 py-1.5 text-xs font-bold transition disabled:cursor-not-allowed ${
                                   user.is_active
                                     ? "bg-emerald-50 text-emerald-700 hover:bg-emerald-100"
                                     : "bg-slate-100 text-slate-500 hover:bg-slate-200"
@@ -1197,8 +1225,15 @@ export default function AdminUsersPage() {
                                       user
                                     )
                                   }
-                                  title="Delete"
-                                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-500 transition hover:border-red-200 hover:bg-red-50 hover:text-red-600"
+                                  disabled={
+                                    isSelf
+                                  }
+                                  title={
+                                    isSelf
+                                      ? "You cannot delete your own account"
+                                      : "Delete"
+                                  }
+                                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-500 transition enabled:hover:border-red-200 enabled:hover:bg-red-50 enabled:hover:text-red-600 disabled:cursor-not-allowed disabled:opacity-40"
                                 >
                                   <Trash2
                                     size={
@@ -1448,7 +1483,10 @@ export default function AdminUsersPage() {
                 </div>
 
                 <div>
-                  <label className="mb-2 block text-sm font-semibold text-slate-700">
+                  <label
+                    htmlFor="user-role"
+                    className="mb-2 block text-sm font-semibold text-slate-700"
+                  >
                     Role{" "}
                     <span className="text-red-500">
                       *
@@ -1456,6 +1494,7 @@ export default function AdminUsersPage() {
                   </label>
 
                   <select
+                    id="user-role"
                     name="role"
                     value={
                       form.role
@@ -1463,7 +1502,15 @@ export default function AdminUsersPage() {
                     onChange={
                       handleChange
                     }
-                    className="h-11 w-full rounded-xl border border-slate-200 px-3.5 text-sm outline-none focus:border-[#0075FF]"
+                    disabled={
+                      editingSelf
+                    }
+                    title={
+                      editingSelf
+                        ? "You cannot change your own admin role"
+                        : undefined
+                    }
+                    className="h-11 w-full rounded-xl border border-slate-200 px-3.5 text-sm outline-none focus:border-[#0075FF] disabled:cursor-not-allowed disabled:bg-slate-50 disabled:text-slate-500"
                   >
                     <option value="ADMIN">
                       Admin
@@ -1559,7 +1606,15 @@ export default function AdminUsersPage() {
                       onChange={
                         handleChange
                       }
-                      className="h-5 w-5 accent-[#0075FF]"
+                      disabled={
+                        editingSelf
+                      }
+                      title={
+                        editingSelf
+                          ? "You cannot deactivate your own account"
+                          : undefined
+                      }
+                      className="h-5 w-5 accent-[#0075FF] disabled:cursor-not-allowed"
                     />
                   </label>
                 </div>
