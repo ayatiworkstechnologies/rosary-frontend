@@ -111,16 +111,18 @@ test.describe("BUG-04 dashboard Create Exam action", () => {
 });
 
 test.describe("BUG-05 forgot password", () => {
-  test("explains how to get a new password and leads back to login", async ({ page }) => {
+  test("requests a reset link and leads back to login", async ({ page }) => {
     await enforceLocalOnly(page);
     await page.goto("/login");
     await page.getByRole("button", { name: "Forgot Password?" }).click();
     await expect(page).toHaveURL(/\/forgot-password$/);
 
     await expect(page.getByRole("heading", { name: "Forgot your password?" })).toBeVisible();
-    await expect(page.getByText("Contact the school office")).toBeVisible();
-    await expect(page.getByText(/admission number.*employee ID/)).toBeVisible();
-    await expect(page.getByText(/will be available here/i)).toHaveCount(0);
+    await expect(page.getByText(/verified recovery email/i)).toBeVisible();
+    await page.getByLabel("Admission number").fill("TESTADM1");
+    await page.getByRole("button", { name: "SEND RESET LINK" }).click();
+    await expect(page.getByRole("heading", { name: "Check your email" })).toBeVisible();
+    await expect(page.getByText(/eligible account exists/i)).toBeVisible();
 
     await page.getByRole("link", { name: "Back to login" }).click();
     await expect(page).toHaveURL(/\/login$/);

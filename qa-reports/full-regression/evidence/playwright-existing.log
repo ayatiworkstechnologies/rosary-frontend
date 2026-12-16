@@ -1,0 +1,2253 @@
+
+Running 51 tests using 1 worker
+
+  ✓   1 [desktop] › e2e\admin.spec.js:19:3 › Admin Portal › dashboard loads with stats and navigation (5.3s)
+  ✓   2 [desktop] › e2e\admin.spec.js:31:3 › Admin Portal › classes: list visible and delete class end-to-end (3.2s)
+  ✓   3 [desktop] › e2e\admin.spec.js:72:3 › Admin Portal › students: list and search (2.6s)
+  ✓   4 [desktop] › e2e\admin.spec.js:78:3 › Admin Portal › teachers: list loads (2.4s)
+  ✓   5 [desktop] › e2e\admin.spec.js:85:3 › Admin Portal › parent linking: linked records table (2.4s)
+  ✓   6 [desktop] › e2e\admin.spec.js:91:3 › Admin Portal › fees: page loads with server pagination (2.5s)
+  ✓   7 [desktop] › e2e\admin.spec.js:120:3 › Admin Portal › exams: server-side pagination + publish/unpublish results (3.7s)
+  ✓   8 [desktop] › e2e\admin.spec.js:162:3 › Admin Portal › exam schedules: list loads (2.6s)
+  ✓   9 [desktop] › e2e\admin.spec.js:169:3 › Admin Portal › circulars and downloads: pages load (2.5s)
+  ✓  10 [desktop] › e2e\admin.spec.js:181:3 › Admin Portal › users: list and search (1.6s)
+  ✓  11 [desktop] › e2e\admin.spec.js:187:3 › Admin Portal › notifications: page loads (1.5s)
+  ✓  12 [desktop] › e2e\admin.spec.js:197:3 › Admin Portal › notifications: disabled email is unavailable with backend reason (1.4s)
+  ✓  13 [desktop] › e2e\admin.spec.js:224:3 › Admin Portal › notifications: sibling student targeting previews one email (3.1s)
+  ✓  14 [desktop] › e2e\admin.spec.js:248:3 › Admin Portal › notifications: review shows recipient, category, and channels (3.3s)
+  ✓  15 [desktop] › e2e\admin.spec.js:269:3 › Admin Portal › notification bell: live inbox with result-submission events (2.1s)
+  ✓  16 [desktop] › e2e\admin.spec.js:308:3 › Admin Portal › admin cannot open teacher-only portal (1.6s)
+  ✓  17 [desktop] › e2e\parent-email.spec.js:17:3 › Parent email verification and preferences › unverified parent requests verification without duplicate submission (2.1s)
+  ✓  18 [desktop] › e2e\parent-email.spec.js:45:3 › Parent email verification and preferences › verified parent preference saves confirmed backend state (2.0s)
+  ✓  19 [desktop] › e2e\parent-email.spec.js:69:3 › Parent email verification and preferences › no-email and API-error states remain safe and actionable (2.7s)
+  ✓  20 [desktop] › e2e\parent-email.spec.js:87:3 › Parent email verification and preferences › verification page confirms once and handles invalid token (1.1s)
+  ✓  21 [desktop] › e2e\parent-email.spec.js:107:3 › Parent email verification and preferences › unsubscribe requires confirmation and reports invalid token (1.5s)
+  ✓  22 [desktop] › e2e\parent.spec.js:87:3 › Parent Portal › admission-number login resolves the linked parent (1.8s)
+  ✓  23 [desktop] › e2e\parent.spec.js:102:3 › Parent Portal › dashboard loads and children show both linked students (1.9s)
+  ✓  24 [desktop] › e2e\parent.spec.js:117:3 › Parent Portal › fees show this child's records (1.6s)
+  ✓  25 [desktop] › e2e\parent.spec.js:130:3 › Parent Portal › attendance shows today's record (1.5s)
+  ✓  26 [desktop] › e2e\parent.spec.js:140:3 › Parent Portal › homework visible for linked child (2.9s)
+  ✓  27 [desktop] › e2e\parent.spec.js:150:3 › Parent Portal › published results visible with marks and grade (1.9s)
+  ✓  28 [desktop] › e2e\parent.spec.js:163:3 › Parent Portal › exam schedule page loads (1.7s)
+  ✓  29 [desktop] › e2e\parent.spec.js:173:3 › Parent Portal › announcement received and visible in notifications (2.0s)
+  ✓  30 [desktop] › e2e\parent.spec.js:186:3 › Parent Portal › parent cannot open admin or teacher portals (1.6s)
+  ✓  31 [desktop] › e2e\portal-shell.spec.js:15:3 › admin shell shows the school brand, content and a fitted sidebar (2.5s)
+  ✓  32 [desktop] › e2e\portal-shell.spec.js:15:3 › teacher shell shows the school brand, content and a fitted sidebar (1.9s)
+  ✓  33 [desktop] › e2e\portal-shell.spec.js:15:3 › parent shell shows the school brand, content and a fitted sidebar (1.8s)
+  ✓  34 [desktop] › e2e\teacher.spec.js:19:3 › Teacher Portal › dashboard loads with assigned classes (1.7s)
+  ✓  35 [desktop] › e2e\teacher.spec.js:25:3 › Teacher Portal › student roster: assigned students visible (2.0s)
+  ✓  36 [desktop] › e2e\teacher.spec.js:35:3 › Teacher Portal › attendance: choose assigned class and submit (2.1s)
+  ✓  37 [desktop] › e2e\teacher.spec.js:55:3 › Teacher Portal › homework: create and see it listed (2.5s)
+  ✓  38 [desktop] › e2e\teacher.spec.js:85:3 › Teacher Portal › exam schedule: create, edit, delete (full CRUD) (2.2s)
+  ✓  39 [desktop] › e2e\teacher.spec.js:140:3 › Teacher Portal › results: enter marks and see validation error for over-marks (3.3s)
+  ✓  40 [desktop] › e2e\teacher.spec.js:199:3 › Teacher Portal › notification bell: live inbox with exam-schedule events (2.0s)
+  ✓  41 [desktop] › e2e\teacher.spec.js:254:3 › Teacher Portal › teacher cannot open admin portal (1.7s)
+  ✘  42 [tablet] › e2e\responsive.spec.js:27:3 › Responsive layout verification › parent portal: dashboard + children usable on small screens (6ms)
+  ✘  43 [tablet] › e2e\responsive.spec.js:54:3 › Responsive layout verification › teacher portal: attendance usable on small screens (11ms)
+  ✘  44 [tablet] › e2e\responsive.spec.js:64:3 › Responsive layout verification › login page renders correctly on small screens (7ms)
+  ✘  45 [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens (7ms)
+  ✘  46 [tablet] › e2e\responsive.spec.js:84:3 › Responsive layout verification › admin notification dropdown usable on small screens (6ms)
+  ✓  47 [mobile] › e2e\responsive.spec.js:27:3 › Responsive layout verification › parent portal: dashboard + children usable on small screens (2.9s)
+  ✓  48 [mobile] › e2e\responsive.spec.js:54:3 › Responsive layout verification › teacher portal: attendance usable on small screens (2.5s)
+  ✓  49 [mobile] › e2e\responsive.spec.js:64:3 › Responsive layout verification › login page renders correctly on small screens (672ms)
+  ✓  50 [mobile] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens (2.2s)
+  ✓  51 [mobile] › e2e\responsive.spec.js:84:3 › Responsive layout verification › admin notification dropdown usable on small screens (1.9s)
+
+
+  1) [tablet] › e2e\responsive.spec.js:27:3 › Responsive layout verification › parent portal: dashboard + children usable on small screens 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Lap1623\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\responsive-Responsive-layo-6c2ee-ren-usable-on-small-screens-tablet\error-context.md
+
+  2) [tablet] › e2e\responsive.spec.js:54:3 › Responsive layout verification › teacher portal: attendance usable on small screens 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Lap1623\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\responsive-Responsive-layo-29bde-nce-usable-on-small-screens-tablet\error-context.md
+
+  3) [tablet] › e2e\responsive.spec.js:64:3 › Responsive layout verification › login page renders correctly on small screens 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Lap1623\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\responsive-Responsive-layo-934da--correctly-on-small-screens-tablet\error-context.md
+
+  4) [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Lap1623\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\responsive-Responsive-layo-6a7a3-eferences-fit-small-screens-tablet\error-context.md
+
+  5) [tablet] › e2e\responsive.spec.js:84:3 › Responsive layout verification › admin notification dropdown usable on small screens 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Lap1623\AppData\Local\ms-playwright\webkit-2370\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\responsive-Responsive-layo-df38c-own-usable-on-small-screens-tablet\error-context.md
+
+  5 failed
+    [tablet] › e2e\responsive.spec.js:27:3 › Responsive layout verification › parent portal: dashboard + children usable on small screens 
+    [tablet] › e2e\responsive.spec.js:54:3 › Responsive layout verification › teacher portal: attendance usable on small screens 
+    [tablet] › e2e\responsive.spec.js:64:3 › Responsive layout verification › login page renders correctly on small screens 
+    [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens 
+    [tablet] › e2e\responsive.spec.js:84:3 › Responsive layout verification › admin notification dropdown usable on small screens 
+  46 passed (3.0m)
+{
+  "config": {
+    "argv": [
+      "C:\\nvm4w\\nodejs\\node.exe",
+      "C:\\Users\\Lap1623\\rosary-frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--reporter=list,json,html"
+    ],
+    "configFile": "C:\\Users\\Lap1623\\rosary-frontend\\playwright.config.js",
+    "rootDir": "C:/Users/Lap1623/rosary-frontend/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/e2e",
+        "testIgnore": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "tablet",
+        "name": "tablet",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\e2e",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "off",
+          "video": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "tablet",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "off",
+          "video": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPad; CPU OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 810,
+            "height": 1080
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "tablet"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "mobile",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "off",
+          "video": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "screen": {
+            "width": 412,
+            "height": 915
+          },
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "mobile"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ],
+      [
+        "html"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "admin.spec.js",
+      "file": "admin.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Admin Portal",
+          "file": "admin.spec.js",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "dashboard loads with stats and navigation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5255,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:07.049Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-9be90bc1de4b3fd492fe",
+              "file": "admin.spec.js",
+              "line": 19,
+              "column": 3
+            },
+            {
+              "title": "classes: list visible and delete class end-to-end",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3206,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:14.584Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-719697e0021c030196d8",
+              "file": "admin.spec.js",
+              "line": 31,
+              "column": 3
+            },
+            {
+              "title": "students: list and search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2601,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:17.834Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-4efd4d0c357214151731",
+              "file": "admin.spec.js",
+              "line": 72,
+              "column": 3
+            },
+            {
+              "title": "teachers: list loads",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2387,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:20.469Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-712e45230ea98b2bf22c",
+              "file": "admin.spec.js",
+              "line": 78,
+              "column": 3
+            },
+            {
+              "title": "parent linking: linked records table",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2408,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:22.892Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-ee5e98352f17c793303f",
+              "file": "admin.spec.js",
+              "line": 85,
+              "column": 3
+            },
+            {
+              "title": "fees: page loads with server pagination",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2533,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:25.331Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-333d5b7b4e00b51be859",
+              "file": "admin.spec.js",
+              "line": 91,
+              "column": 3
+            },
+            {
+              "title": "exams: server-side pagination + publish/unpublish results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3662,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:27.898Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-6bb13730013dfb796177",
+              "file": "admin.spec.js",
+              "line": 120,
+              "column": 3
+            },
+            {
+              "title": "exam schedules: list loads",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2569,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:31.585Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-e4fff3228d0b6f06f24b",
+              "file": "admin.spec.js",
+              "line": 162,
+              "column": 3
+            },
+            {
+              "title": "circulars and downloads: pages load",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2471,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:34.184Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-2e35c0123e611fab3e56",
+              "file": "admin.spec.js",
+              "line": 169,
+              "column": 3
+            },
+            {
+              "title": "users: list and search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1649,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:36.682Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-fc2a33c1ab79318b85f7",
+              "file": "admin.spec.js",
+              "line": 181,
+              "column": 3
+            },
+            {
+              "title": "notifications: page loads",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1508,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:38.354Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-b957c43a96a6eb017f12",
+              "file": "admin.spec.js",
+              "line": 187,
+              "column": 3
+            },
+            {
+              "title": "notifications: disabled email is unavailable with backend reason",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1407,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:39.888Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-80e4e5820d4cb72604f1",
+              "file": "admin.spec.js",
+              "line": 197,
+              "column": 3
+            },
+            {
+              "title": "notifications: sibling student targeting previews one email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3069,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:41.319Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-f12fff1ef977c4bea005",
+              "file": "admin.spec.js",
+              "line": 224,
+              "column": 3
+            },
+            {
+              "title": "notifications: review shows recipient, category, and channels",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3312,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:44.411Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-69018d5bb190b4873fd5",
+              "file": "admin.spec.js",
+              "line": 248,
+              "column": 3
+            },
+            {
+              "title": "notification bell: live inbox with result-submission events",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2054,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:47.765Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-0beba0356d1b4d9dc68c",
+              "file": "admin.spec.js",
+              "line": 269,
+              "column": 3
+            },
+            {
+              "title": "admin cannot open teacher-only portal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1643,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:49.865Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "73482573f1568b679d78-f8b86e3fec3d680597de",
+              "file": "admin.spec.js",
+              "line": 308,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "parent-email.spec.js",
+      "file": "parent-email.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Parent email verification and preferences",
+          "file": "parent-email.spec.js",
+          "line": 16,
+          "column": 6,
+          "specs": [
+            {
+              "title": "unverified parent requests verification without duplicate submission",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2132,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:51.570Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07f0e016a5742de27f5c-80cc9f75ffdef71b7a98",
+              "file": "parent-email.spec.js",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "verified parent preference saves confirmed backend state",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2041,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:53.728Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07f0e016a5742de27f5c-2b8a164526a3c3c6d85e",
+              "file": "parent-email.spec.js",
+              "line": 45,
+              "column": 3
+            },
+            {
+              "title": "no-email and API-error states remain safe and actionable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2728,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:55.807Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07f0e016a5742de27f5c-ba9bee9681055859ab7b",
+              "file": "parent-email.spec.js",
+              "line": 69,
+              "column": 3
+            },
+            {
+              "title": "verification page confirms once and handles invalid token",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1080,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:58.569Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07f0e016a5742de27f5c-1bbc0be74ff32ed1b32e",
+              "file": "parent-email.spec.js",
+              "line": 87,
+              "column": 3
+            },
+            {
+              "title": "unsubscribe requires confirmation and reports invalid token",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1520,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:16:59.711Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07f0e016a5742de27f5c-cc2c77d3d9c4592d4bd2",
+              "file": "parent-email.spec.js",
+              "line": 107,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "parent.spec.js",
+      "file": "parent.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Parent Portal",
+          "file": "parent.spec.js",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "admission-number login resolves the linked parent",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1815,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:01.313Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-78d15176b3765ed81d53",
+              "file": "parent.spec.js",
+              "line": 87,
+              "column": 3
+            },
+            {
+              "title": "dashboard loads and children show both linked students",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1921,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:03.987Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-38c7c8abb29943709f50",
+              "file": "parent.spec.js",
+              "line": 102,
+              "column": 3
+            },
+            {
+              "title": "fees show this child's records",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1635,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:05.950Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-e0d5ca0e88cb1dea1ece",
+              "file": "parent.spec.js",
+              "line": 117,
+              "column": 3
+            },
+            {
+              "title": "attendance shows today's record",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1475,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:07.608Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-1643c69c02333630f19c",
+              "file": "parent.spec.js",
+              "line": 130,
+              "column": 3
+            },
+            {
+              "title": "homework visible for linked child",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2924,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:09.100Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-7291621748ab673006b3",
+              "file": "parent.spec.js",
+              "line": 140,
+              "column": 3
+            },
+            {
+              "title": "published results visible with marks and grade",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1930,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:12.054Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-7437364a87a3b9faa36f",
+              "file": "parent.spec.js",
+              "line": 150,
+              "column": 3
+            },
+            {
+              "title": "exam schedule page loads",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1744,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:14.013Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-a9a853cadd414bd98938",
+              "file": "parent.spec.js",
+              "line": 163,
+              "column": 3
+            },
+            {
+              "title": "announcement received and visible in notifications",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2023,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:15.787Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-c7373804372affe87d2f",
+              "file": "parent.spec.js",
+              "line": 173,
+              "column": 3
+            },
+            {
+              "title": "parent cannot open admin or teacher portals",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1560,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:17.847Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53071686ee8ae7767505-c42586777a2af58e6374",
+              "file": "parent.spec.js",
+              "line": 186,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "portal-shell.spec.js",
+      "file": "portal-shell.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "admin shell shows the school brand, content and a fitted sidebar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2454,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T13:17:19.463Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4698a48b4d481c902acb-b245bb69acb03bd3b906",
+          "file": "portal-shell.spec.js",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "teacher shell shows the school brand, content and a fitted sidebar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1914,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T13:17:21.954Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4698a48b4d481c902acb-0bdfd839fa461b58bcdc",
+          "file": "portal-shell.spec.js",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "parent shell shows the school brand, content and a fitted sidebar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1771,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T13:17:23.911Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4698a48b4d481c902acb-115d0c9f7f5fc22c8db6",
+          "file": "portal-shell.spec.js",
+          "line": 15,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "teacher.spec.js",
+      "file": "teacher.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Teacher Portal",
+          "file": "teacher.spec.js",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "dashboard loads with assigned classes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1684,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:25.743Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-f07dcf8183b3b970760a",
+              "file": "teacher.spec.js",
+              "line": 19,
+              "column": 3
+            },
+            {
+              "title": "student roster: assigned students visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1988,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:27.452Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-ef39d4953fe67a717455",
+              "file": "teacher.spec.js",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "attendance: choose assigned class and submit",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2128,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:29.464Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-615b53bb2b0f262602c1",
+              "file": "teacher.spec.js",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "homework: create and see it listed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2539,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:31.620Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-400b4afc21ab3c5a0ae6",
+              "file": "teacher.spec.js",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "exam schedule: create, edit, delete (full CRUD)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2246,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:34.187Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-4a3704af730aee2b8f7e",
+              "file": "teacher.spec.js",
+              "line": 85,
+              "column": 3
+            },
+            {
+              "title": "results: enter marks and see validation error for over-marks",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3337,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:36.456Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-0c28089d006cbfdc81c5",
+              "file": "teacher.spec.js",
+              "line": 140,
+              "column": 3
+            },
+            {
+              "title": "notification bell: live inbox with exam-schedule events",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2035,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:39.829Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-6ae696c670d83f153b63",
+              "file": "teacher.spec.js",
+              "line": 199,
+              "column": 3
+            },
+            {
+              "title": "teacher cannot open admin portal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1684,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:41.910Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "30329d239e5c8b37e4c2-efb881bda318aea372f6",
+              "file": "teacher.spec.js",
+              "line": 254,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "responsive.spec.js",
+      "file": "responsive.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Responsive layout verification",
+          "file": "responsive.spec.js",
+          "line": 15,
+          "column": 6,
+          "specs": [
+            {
+              "title": "parent portal: dashboard + children usable on small screens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "tablet",
+                  "projectName": "tablet",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6,
+                      "error": {
+                        "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+                        "stack": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:45.202Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Lap1623\\rosary-frontend\\test-results\\responsive-Responsive-layo-6c2ee-ren-usable-on-small-screens-tablet\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-b864e6f7b509292386c6",
+              "file": "responsive.spec.js",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "teacher portal: attendance usable on small screens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "tablet",
+                  "projectName": "tablet",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 11,
+                      "error": {
+                        "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+                        "stack": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:46.415Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Lap1623\\rosary-frontend\\test-results\\responsive-Responsive-layo-29bde-nce-usable-on-small-screens-tablet\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-fe587b84cb3c56ba390b",
+              "file": "responsive.spec.js",
+              "line": 54,
+              "column": 3
+            },
+            {
+              "title": "login page renders correctly on small screens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "tablet",
+                  "projectName": "tablet",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7,
+                      "error": {
+                        "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+                        "stack": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:48.521Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Lap1623\\rosary-frontend\\test-results\\responsive-Responsive-layo-934da--correctly-on-small-screens-tablet\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-327bc394d7a5d9471a40",
+              "file": "responsive.spec.js",
+              "line": 64,
+              "column": 3
+            },
+            {
+              "title": "parent email preferences fit small screens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "tablet",
+                  "projectName": "tablet",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7,
+                      "error": {
+                        "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+                        "stack": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:50.288Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Lap1623\\rosary-frontend\\test-results\\responsive-Responsive-layo-6a7a3-eferences-fit-small-screens-tablet\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-e36004d3a99714d4fe79",
+              "file": "responsive.spec.js",
+              "line": 73,
+              "column": 3
+            },
+            {
+              "title": "admin notification dropdown usable on small screens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "tablet",
+                  "projectName": "tablet",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6,
+                      "error": {
+                        "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+                        "stack": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\Lap1623\\AppData\\Local\\ms-playwright\\webkit-2370\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:51.631Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Lap1623\\rosary-frontend\\test-results\\responsive-Responsive-layo-df38c-own-usable-on-small-screens-tablet\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-249f440c0ed8ed453666",
+              "file": "responsive.spec.js",
+              "line": 84,
+              "column": 3
+            },
+            {
+              "title": "parent portal: dashboard + children usable on small screens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2896,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:53.037Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-03078f656c9839798762",
+              "file": "responsive.spec.js",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "teacher portal: attendance usable on small screens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2488,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:56.212Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-b04088f2826aae948091",
+              "file": "responsive.spec.js",
+              "line": 54,
+              "column": 3
+            },
+            {
+              "title": "login page renders correctly on small screens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 672,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:58.729Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-4ba4de872bedd7186190",
+              "file": "responsive.spec.js",
+              "line": 64,
+              "column": 3
+            },
+            {
+              "title": "parent email preferences fit small screens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2226,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:17:59.422Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-1ddc16bf90d8fa133065",
+              "file": "responsive.spec.js",
+              "line": 73,
+              "column": 3
+            },
+            {
+              "title": "admin notification dropdown usable on small screens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1852,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T13:18:01.669Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-b36474d67c2b4021bb13",
+              "file": "responsive.spec.js",
+              "line": 84,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T13:15:05.990Z",
+    "duration": 178985.022,
+    "expected": 46,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

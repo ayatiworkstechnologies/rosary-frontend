@@ -1,0 +1,12 @@
+..........................                                               [100%]
+============================== warnings summary ===============================
+..\..\..\..\..\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+test_email_regression.py: 14 warnings
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\sqlalchemy\engine\default.py:952: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+    cursor.execute(statement, parameters)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+26 passed, 15 warnings in 14.40s

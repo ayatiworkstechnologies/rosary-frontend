@@ -1,0 +1,54 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Lap1623\rosary-backend\venv\Scripts\python.exe
+rootdir: C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\backend
+configfile: pytest.ini
+plugins: anyio-4.15.0
+collecting ... collected 35 items
+
+test_portal_workflows.py::test_admin_dashboard_matches_db PASSED         [  2%]
+test_portal_workflows.py::test_admin_classes_crud PASSED                 [  5%]
+test_portal_workflows.py::test_admin_classes_validation[bad0] PASSED     [  8%]
+test_portal_workflows.py::test_admin_classes_validation[bad1] PASSED     [ 11%]
+test_portal_workflows.py::test_admin_classes_validation[bad2] PASSED     [ 14%]
+test_portal_workflows.py::test_admin_delete_class_with_students_is_guarded PASSED [ 17%]
+test_portal_workflows.py::test_admin_student_admission_lifecycle PASSED  [ 20%]
+test_portal_workflows.py::test_admin_student_validation[bad0] PASSED     [ 22%]
+test_portal_workflows.py::test_admin_student_validation[bad1] PASSED     [ 25%]
+test_portal_workflows.py::test_admin_student_validation[bad2] PASSED     [ 28%]
+test_portal_workflows.py::test_admin_student_validation[bad3] PASSED     [ 31%]
+test_portal_workflows.py::test_admin_student_validation[bad4] PASSED     [ 34%]
+test_portal_workflows.py::test_admin_student_validation[bad5] PASSED     [ 37%]
+test_portal_workflows.py::test_admin_student_validation[bad6] PASSED     [ 40%]
+test_portal_workflows.py::test_admin_teacher_lifecycle_and_assignment PASSED [ 42%]
+test_portal_workflows.py::test_admin_parent_crud_and_linking PASSED      [ 45%]
+test_portal_workflows.py::test_admin_users_module SKIPPED (BLOCKED-E...) [ 48%]
+test_portal_workflows.py::test_admin_cannot_deactivate_self PASSED       [ 51%]
+test_portal_workflows.py::test_admin_cannot_delete_self PASSED           [ 54%]
+test_portal_workflows.py::test_admin_cannot_demote_self PASSED           [ 57%]
+test_portal_workflows.py::test_admin_exam_and_schedule_crud PASSED       [ 60%]
+test_portal_workflows.py::test_admin_circulars_and_calendar PASSED       [ 62%]
+test_portal_workflows.py::test_admin_downloads_crud_and_parent_visibility PASSED [ 65%]
+test_portal_workflows.py::test_fees_flow PASSED                          [ 68%]
+test_portal_workflows.py::test_teacher_dashboard_classes_roster PASSED   [ 71%]
+test_portal_workflows.py::test_flow3_attendance PASSED                   [ 74%]
+test_portal_workflows.py::test_flow4_homework PASSED                     [ 77%]
+test_portal_workflows.py::test_flow5_exam_marks_publish_results PASSED   [ 80%]
+test_portal_workflows.py::test_teacher_results_locked_after_publication PASSED [ 82%]
+test_portal_workflows.py::test_admin_results_crud PASSED                 [ 85%]
+test_portal_workflows.py::test_parent_dashboard_multi_child PASSED       [ 88%]
+test_portal_workflows.py::test_circular_audience_targeting PASSED        [ 91%]
+test_portal_workflows.py::test_notification_read_unread PASSED           [ 94%]
+test_portal_workflows.py::test_admin_assign_class_api_on_sqlite SKIPPED  [ 97%]
+test_portal_workflows.py::test_admin_schedule_rejects_date_outside_exam_window PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\..\..\..\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+test_portal_workflows.py: 15 warnings
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\sqlalchemy\engine\default.py:952: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+    cursor.execute(statement, parameters)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================= 33 passed, 2 skipped, 16 warnings in 7.90s ==================

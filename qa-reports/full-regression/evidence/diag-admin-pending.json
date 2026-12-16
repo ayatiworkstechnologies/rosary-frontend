@@ -1,0 +1,6 @@
+{
+ "pendingAfter10s": [
+  "GET http://127.0.0.1:3100/admin/exams/add?_rsc=cduDTPtv0UIYlG9Y type=fetch"
+ ],
+ "failed": []
+}

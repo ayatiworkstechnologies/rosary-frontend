@@ -1,0 +1,45 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Lap1623\rosary-backend\venv\Scripts\python.exe
+rootdir: C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\backend
+configfile: pytest.ini
+plugins: anyio-4.15.0
+collecting ... collected 26 items
+
+test_email_regression.py::test_homework_email_class_scoped_and_deduped PASSED [  3%]
+test_email_regression.py::test_attendance_absent_and_correction PASSED   [  7%]
+test_email_regression.py::test_results_publication_email PASSED          [ 11%]
+test_email_regression.py::test_circular_email_audience[ALL-None-expect0] PASSED [ 15%]
+test_email_regression.py::test_circular_email_audience[PARENT-None-expect1] PASSED [ 19%]
+test_email_regression.py::test_circular_email_audience[CLASS-class_b-expect2] PASSED [ 23%]
+test_email_regression.py::test_circular_email_audience[CLASS-class_a-expect3] PASSED [ 26%]
+test_email_regression.py::test_circular_email_audience[TEACHER-None-expect4] PASSED [ 30%]
+test_email_regression.py::test_event_email PASSED                        [ 34%]
+test_email_regression.py::test_fee_payment_confirmation_email PASSED     [ 38%]
+test_email_regression.py::test_flags_off_means_no_email_but_in_app_kept PASSED [ 42%]
+test_email_regression.py::test_test_mode_allowlist_fail_closed PASSED    [ 46%]
+test_email_regression.py::test_ineligible_recipients_excluded PASSED     [ 50%]
+test_email_regression.py::test_account_creation_generates_no_email PASSED [ 53%]
+test_email_regression.py::test_no_email_ever_addressed_to_staff PASSED   [ 57%]
+test_email_regression.py::test_bulk_all_parents PASSED                   [ 61%]
+test_email_regression.py::test_bulk_class_and_student_targeting PASSED   [ 65%]
+test_email_regression.py::test_bulk_count_mismatch_refused PASSED        [ 69%]
+test_email_regression.py::test_bulk_test_mode_admin_allowlist PASSED     [ 73%]
+test_email_regression.py::test_fee_reminder_gate PASSED                  [ 76%]
+test_email_regression.py::test_worker_delivers_to_local_smtp_sandbox PASSED [ 80%]
+test_email_regression.py::test_smtp_connection_failure_retries_then_fails PASSED [ 84%]
+test_email_regression.py::test_smtp_recipient_rejection_is_permanent PASSED [ 88%]
+test_email_regression.py::test_provider_rejection_mock_retry_and_metrics PASSED [ 92%]
+test_email_regression.py::test_duplicate_event_single_batch PASSED       [ 96%]
+test_email_regression.py::test_worker_kill_switch_cancels_queued_category PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\..\..\..\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+test_email_regression.py: 14 warnings
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\sqlalchemy\engine\default.py:952: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+    cursor.execute(statement, parameters)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+====================== 26 passed, 15 warnings in 11.92s =======================

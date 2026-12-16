@@ -1,0 +1,12 @@
+{
+ "tally": {
+  "/api/v1/admin/circulars?is_active=true 200": 60,
+  "/api/v1/admin/dashboard/stats 200": 60,
+  "/api/v1/admin/students 200": 60,
+  "/api/v1/admin/fees 200": 60,
+  "/api/v1/admin/exams 200": 60,
+  "/notifications/unread-count 403": 60,
+  "/api/v1/admin/calendar 200": 60
+ },
+ "samples": {}
+}

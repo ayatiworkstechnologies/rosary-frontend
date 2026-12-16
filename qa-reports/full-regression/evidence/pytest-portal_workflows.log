@@ -1,0 +1,93 @@
+.............F..sFFF.............sF                                      [100%]
+================================== FAILURES ===================================
+_____________________ test_admin_student_validation[bad6] _____________________
+C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\backend\test_portal_workflows.py:118: in test_admin_student_validation
+    assert r.status_code in (400, 404, 409, 422), f"{bad} -> {r.status_code} {r.text[:200]}"
+E   AssertionError: {'admission_no': 'QAX6', 'full_name': 'x', 'date_of_birth': '2099-01-01'} -> 201 {"success":true,"message":"Student created successfully","data":{"id":5,"admission_no":"QAX6","roll_no":null,"full_name":"x","date_of_birth":"2099-01-01","parent_email":null,"gender":null,"class_id":n
+E   assert 201 in (400, 404, 409, 422)
+E    +  where 201 = <Response [201 Created]>.status_code
+---------------------------- Captured stderr call -----------------------------
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/admin/students "HTTP/1.1 201 Created"
+------------------------------ Captured log call ------------------------------
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/admin/students "HTTP/1.1 201 Created"
+______________________ test_admin_cannot_deactivate_self ______________________
+C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\backend\test_portal_workflows.py:218: in test_admin_cannot_deactivate_self
+    assert a.status_code in (400, 403, 409) and still == 200, (
+E   AssertionError: self-deactivate -> 200; own session afterwards -> 403
+E   assert (200 in (400, 403, 409))
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/admin/users "HTTP/1.1 201 Created"
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: PATCH http://testserver/api/v1/admin/users/10/status "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: GET http://testserver/api/v1/auth/me "HTTP/1.1 403 Forbidden"
+------------------------------ Captured log call ------------------------------
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/admin/users "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1084 HTTP Request: PATCH http://testserver/api/v1/admin/users/10/status "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1084 HTTP Request: GET http://testserver/api/v1/auth/me "HTTP/1.1 403 Forbidden"
+________________________ test_admin_cannot_delete_self ________________________
+C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\backend\test_portal_workflows.py:226: in test_admin_cannot_delete_self
+    assert b.status_code in (400, 403, 409) and still == 200, (
+E   AssertionError: self-delete -> 200; own session afterwards -> 401
+E   assert (200 in (400, 403, 409))
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/admin/users "HTTP/1.1 201 Created"
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: DELETE http://testserver/api/v1/admin/users/11 "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: GET http://testserver/api/v1/auth/me "HTTP/1.1 401 Unauthorized"
+------------------------------ Captured log call ------------------------------
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/admin/users "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1084 HTTP Request: DELETE http://testserver/api/v1/admin/users/11 "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1084 HTTP Request: GET http://testserver/api/v1/auth/me "HTTP/1.1 401 Unauthorized"
+________________________ test_admin_cannot_demote_self ________________________
+C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\backend\test_portal_workflows.py:234: in test_admin_cannot_demote_self
+    assert r.status_code in (400, 403, 409) and still == 200, (
+E   AssertionError: self-demote -> 200; admin access afterwards -> 403
+E   assert (200 in (400, 403, 409))
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/admin/users "HTTP/1.1 201 Created"
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: PUT http://testserver/api/v1/admin/users/11 "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: GET http://testserver/api/v1/admin/dashboard/stats "HTTP/1.1 403 Forbidden"
+------------------------------ Captured log call ------------------------------
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/admin/users "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1084 HTTP Request: PUT http://testserver/api/v1/admin/users/11 "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1084 HTTP Request: GET http://testserver/api/v1/admin/dashboard/stats "HTTP/1.1 403 Forbidden"
+____________ test_admin_schedule_rejects_date_outside_exam_window _____________
+C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\backend\test_portal_workflows.py:542: in test_admin_schedule_rejects_date_outside_exam_window
+    assert r.status_code in (400, 422), (
+E   AssertionError: admin accepted exam_date outside exam window -> 201; teacher path -> 400
+E   assert 201 in (400, 422)
+E    +  where 201 = <Response [201 Created]>.status_code
+---------------------------- Captured stderr call -----------------------------
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/admin/exams "HTTP/1.1 201 Created"
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/admin/exam-schedules "HTTP/1.1 201 Created"
+INFO:httpx2:HTTP Request: POST http://testserver/api/v1/teacher/exam-schedule "HTTP/1.1 400 Bad Request"
+------------------------------ Captured log call ------------------------------
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/admin/exams "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/admin/exam-schedules "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1084 HTTP Request: POST http://testserver/api/v1/teacher/exam-schedule "HTTP/1.1 400 Bad Request"
+============================== warnings summary ===============================
+..\..\..\..\..\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+test_portal_workflows.py: 16 warnings
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\sqlalchemy\engine\default.py:952: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+    cursor.execute(statement, parameters)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] test_portal_workflows.py:203: BLOCKED-ENV: orphan parent_profiles row left by an earlier parent delete (SQLite does not enforce ON DELETE CASCADE; id reused)
+SKIPPED [1] test_portal_workflows.py:528: BLOCKED-ENV: MySQL-only `<=>` operator not supported by SQLite test DB
+FAILED test_portal_workflows.py::test_admin_student_validation[bad6] - Assert...
+FAILED test_portal_workflows.py::test_admin_cannot_deactivate_self - Assertio...
+FAILED test_portal_workflows.py::test_admin_cannot_delete_self - AssertionErr...
+FAILED test_portal_workflows.py::test_admin_cannot_demote_self - AssertionErr...
+FAILED test_portal_workflows.py::test_admin_schedule_rejects_date_outside_exam_window
+5 failed, 28 passed, 2 skipped, 17 warnings in 12.40s

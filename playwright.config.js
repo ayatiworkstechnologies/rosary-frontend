@@ -61,6 +61,13 @@ export default defineConfig({
       testMatch: /responsive\.spec\.js/,
       use: { ...devices["Pixel 7"] },
     },
+    // Kept separate from the Chromium release suite so engine-specific
+    // authentication failures are visible without changing existing coverage.
+    {
+      name: "webkit",
+      testIgnore: /responsive\.spec\.js/,
+      use: { ...devices["Desktop Safari"], viewport: { width: 1440, height: 900 } },
+    },
   ],
 
   webServer: [

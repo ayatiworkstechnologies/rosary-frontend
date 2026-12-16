@@ -1,0 +1,222 @@
+
+Running 54 tests using 1 worker
+
+  ✓   1 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › admin: login, every module page renders without server errors, logout (9.3s)
+  ✓   2 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › teacher: login, every module page renders without server errors, logout (6.0s)
+  ✓   3 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › parent: login, every module page renders without server errors, logout (6.5s)
+  ✓   4 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:50:1 › invalid credentials show an error and stay on /login (1.7s)
+  ✓   5 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (2.0s)
+  ✓   6 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:72:1 › unauthenticated deep link redirects to /login (1.8s)
+  ✘   7 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path (1.3s)
+  ✓   8 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:6:1 › Flow 1: admin admits student via UI -> generated parent login sees only that child (6.0s)
+  ✓   9 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:30:1 › Flow 2: teacher sees assigned class and only its students (2.7s)
+  ✓  10 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:39:1 › Flow 3: teacher marks ABSENT -> parent attendance shows it, other family does not (2.7s)
+  ✓  11 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:61:1 › Flow 4: homework created by teacher UI is visible to the right parent only (7.4s)
+  ✓  12 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:83:1 › Flow 5: marks -> admin publishes -> parent sees result; unpublished hidden (2.7s)
+  ✓  13 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:104:1 › Flow 6: admin publishes PARENT circular via UI -> parent sees, teacher does not (8.4s)
+  ✓  14 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:129:1 › Flow 7: admin fee + partial payment -> parent fees page shows status (2.6s)
+  ✓  15 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:147:1 › Notification bell: admin announcement reaches parent and read state updates (2.9s)
+  ✘  16 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:167:1 › Link integrity: every in-app link on each portal's dashboard and nav resolves (no 404) (6.7s)
+  ✓  17 [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › admin: login, every module page renders without server errors, logout (19.6s)
+  ✓  18 [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › teacher: login, every module page renders without server errors, logout (9.5s)
+  ✓  19 [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › parent: login, every module page renders without server errors, logout (10.7s)
+  ✓  20 [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:50:1 › invalid credentials show an error and stay on /login (2.2s)
+  ✓  21 [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (3.7s)
+  ✓  22 [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:72:1 › unauthenticated deep link redirects to /login (2.3s)
+  ✘  23 [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path (1.7s)
+  ✓  24 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › admin: login, every module page renders without server errors, logout (23.8s)
+  ✓  25 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › teacher: login, every module page renders without server errors, logout (20.0s)
+  ✓  26 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:21:3 › parent: login, every module page renders without server errors, logout (24.2s)
+  ✓  27 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:50:1 › invalid credentials show an error and stay on /login (6.0s)
+  ✓  28 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (9.0s)
+  ✓  29 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:72:1 › unauthenticated deep link redirects to /login (5.6s)
+  ✘  30 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path (4.0s)
+  ✓  31 [vp-375x812] › qa-reports\full-regression\suites\e2e\responsive.spec.js:39:1 › login page fits viewport (935ms)
+  ✓  32 [vp-375x812] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › admin portal pages: no overflow, navigation reachable, a11y basics (4.1s)
+  ✓  33 [vp-375x812] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › teacher portal pages: no overflow, navigation reachable, a11y basics (3.1s)
+  ✓  34 [vp-375x812] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › parent portal pages: no overflow, navigation reachable, a11y basics (3.1s)
+  ✓  35 [vp-390x844] › qa-reports\full-regression\suites\e2e\responsive.spec.js:39:1 › login page fits viewport (897ms)
+  ✓  36 [vp-390x844] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › admin portal pages: no overflow, navigation reachable, a11y basics (4.1s)
+  ✓  37 [vp-390x844] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › teacher portal pages: no overflow, navigation reachable, a11y basics (3.0s)
+  ✓  38 [vp-390x844] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › parent portal pages: no overflow, navigation reachable, a11y basics (3.7s)
+  ✓  39 [vp-768x1024] › qa-reports\full-regression\suites\e2e\responsive.spec.js:39:1 › login page fits viewport (1.0s)
+  ✓  40 [vp-768x1024] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › admin portal pages: no overflow, navigation reachable, a11y basics (4.7s)
+  ✓  41 [vp-768x1024] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › teacher portal pages: no overflow, navigation reachable, a11y basics (3.3s)
+  ✓  42 [vp-768x1024] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › parent portal pages: no overflow, navigation reachable, a11y basics (3.6s)
+  ✓  43 [vp-1024x768] › qa-reports\full-regression\suites\e2e\responsive.spec.js:39:1 › login page fits viewport (1.8s)
+  ✓  44 [vp-1024x768] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › admin portal pages: no overflow, navigation reachable, a11y basics (4.5s)
+  ✓  45 [vp-1024x768] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › teacher portal pages: no overflow, navigation reachable, a11y basics (3.4s)
+  ✓  46 [vp-1024x768] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › parent portal pages: no overflow, navigation reachable, a11y basics (4.1s)
+  ✓  47 [vp-1440x900] › qa-reports\full-regression\suites\e2e\responsive.spec.js:39:1 › login page fits viewport (1.9s)
+  ✓  48 [vp-1440x900] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › admin portal pages: no overflow, navigation reachable, a11y basics (4.3s)
+  ✓  49 [vp-1440x900] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › teacher portal pages: no overflow, navigation reachable, a11y basics (3.7s)
+  ✓  50 [vp-1440x900] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › parent portal pages: no overflow, navigation reachable, a11y basics (4.2s)
+  ✓  51 [vp-1920x1080] › qa-reports\full-regression\suites\e2e\responsive.spec.js:39:1 › login page fits viewport (1.6s)
+  ✓  52 [vp-1920x1080] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › admin portal pages: no overflow, navigation reachable, a11y basics (5.2s)
+  ✓  53 [vp-1920x1080] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › teacher portal pages: no overflow, navigation reachable, a11y basics (4.2s)
+  ✓  54 [vp-1920x1080] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › parent portal pages: no overflow, navigation reachable, a11y basics (4.1s)
+
+
+  1) [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path 
+
+    Error: forgot-password is a placeholder with no recovery action
+
+    expect(received).not.toMatch(expected)
+
+    Expected pattern: not /will be available here/i
+    Received string:      "ROSARY SCHOOL PORTAL
+    
+    Forgot Password
+    
+    Password recovery will be available here."
+
+      84 |   test.info().annotations.push({ type: "page-text", description: body.slice(0, 200) });
+      85 |   expect(body, "forgot-password is a placeholder with no recovery action")
+    > 86 |     .not.toMatch(/will be available here/i);
+         |          ^
+      87 | });
+      88 |
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:86:10
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-chromium\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:167:1 › Link integrity: every in-app link on each portal's dashboard and nav resolves (no 404) 
+
+    Error: links that 404
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "admin: /admin/exams/add",
+    + ]
+
+      176 |     }
+      177 |   }
+    > 178 |   expect(broken, "links that 404").toEqual([]);
+          |                                    ^
+      179 | });
+      180 |
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\flows.spec.js:178:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\flows-Link-integrity-every-16b42-rd-and-nav-resolves-no-404--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\flows-Link-integrity-every-16b42-rd-and-nav-resolves-no-404--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\full-regression\evidence\playwright-artifacts\flows-Link-integrity-every-16b42-rd-and-nav-resolves-no-404--chromium\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\flows-Link-integrity-every-16b42-rd-and-nav-resolves-no-404--chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\full-regression\evidence\playwright-artifacts\flows-Link-integrity-every-16b42-rd-and-nav-resolves-no-404--chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path 
+
+    Error: forgot-password is a placeholder with no recovery action
+
+    expect(received).not.toMatch(expected)
+
+    Expected pattern: not /will be available here/i
+    Received string:      "ROSARY SCHOOL PORTAL
+    
+    Forgot Password
+    
+    Password recovery will be available here."
+
+      84 |   test.info().annotations.push({ type: "page-text", description: body.slice(0, 200) });
+      85 |   expect(body, "forgot-password is a placeholder with no recovery action")
+    > 86 |     .not.toMatch(/will be available here/i);
+         |          ^
+      87 | });
+      88 |
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:86:10
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-firefox\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path 
+
+    Error: forgot-password is a placeholder with no recovery action
+
+    expect(received).not.toMatch(expected)
+
+    Expected pattern: not /will be available here/i
+    Received string:      "ROSARY SCHOOL PORTAL
+    
+    Forgot Password
+    
+    Password recovery will be available here."
+
+      84 |   test.info().annotations.push({ type: "page-text", description: body.slice(0, 200) });
+      85 |   expect(body, "forgot-password is a placeholder with no recovery action")
+    > 86 |     .not.toMatch(/will be available here/i);
+         |          ^
+      87 | });
+      88 |
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:86:10
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-webkit\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\full-regression\evidence\playwright-artifacts\cross-browser-forgot-passw-ad6a4-s-to-a-usable-recovery-path-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path 
+    [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:167:1 › Link integrity: every in-app link on each portal's dashboard and nav resolves (no 404) 
+    [firefox] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:79:1 › forgot-password link leads to a usable recovery path 
+  50 passed (5.5m)

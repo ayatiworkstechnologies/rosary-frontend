@@ -1,0 +1,30 @@
+{
+ "parent_user_id": 4,
+ "statuses": [
+  [
+   200,
+   "{\"message\":\"Notification request accepted\",\"recipient_count\":1,\"notifications_created\":1,\"batch_id\":1,\"email_queued\":0,\""
+  ],
+  [
+   200,
+   "{\"message\":\"Notification request already accepted\",\"recipient_count\":1,\"notifications_created\":1,\"batch_id\":1,\"email_que"
+  ],
+  [
+   200,
+   "{\"message\":\"Notification request already accepted\",\"recipient_count\":1,\"notifications_created\":1,\"batch_id\":1,\"email_que"
+  ],
+  [
+   200,
+   "{\"message\":\"Notification request already accepted\",\"recipient_count\":1,\"notifications_created\":1,\"batch_id\":1,\"email_que"
+  ],
+  [
+   200,
+   "{\"message\":\"Notification request already accepted\",\"recipient_count\":1,\"notifications_created\":1,\"batch_id\":1,\"email_que"
+  ],
+  [
+   200,
+   "{\"message\":\"Notification request already accepted\",\"recipient_count\":1,\"notifications_created\":1,\"batch_id\":1,\"email_que"
+  ]
+ ],
+ "in_app_notifications_created_for_parent": 1
+}

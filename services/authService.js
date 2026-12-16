@@ -12,6 +12,16 @@ export async function getCurrentUser() {
   return response.data;
 }
 
+export async function requestPasswordReset(payload) {
+  const response = await api.post("/auth/password-reset/request", payload);
+  return response.data;
+}
+
+export async function confirmPasswordReset(payload) {
+  const response = await api.post("/auth/password-reset/confirm", payload);
+  return response.data;
+}
+
 export function logoutUser() {
   if (typeof window === "undefined") return;
 

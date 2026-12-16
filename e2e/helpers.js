@@ -72,11 +72,26 @@ export async function login(page, accountKey, role, usernameOrAdmission, remembe
   await page.getByRole("button", { name: roleLabel(role) }).click();
   await page.locator('input[name="username"]').fill(username);
   await page.locator('input[name="password"]').fill(password);
-  if (remember) {
-    await page.locator('input[name="remember"]').check();
-  }
+  // The UI defaults to Remember Me; set both branches explicitly so tests
+  // exercise the requested persistence mode rather than browser defaults.
+  await page.locator('input[name="remember"]').setChecked(remember);
   await page.getByRole("button", { name: /LOGIN|Sign/i }).click();
   await page.waitForURL(roleHomePattern(role), { timeout: 45_000 });
+  // The route change can win the URL race before browser storage is visible
+  // to a subsequent hard navigation on compact/tablet emulation. Poll the
+  // actual session prerequisite instead of adding a timing delay.
+  await expect
+    .poll(() => page.evaluate(() => localStorage.getItem("access_token") || sessionStorage.getItem("access_token")), {
+      timeout: 10_000,
+    })
+    .not.toBeNull();
+  // AuthGuard has completed only once the authenticated shell is rendered.
+  // This makes a following hard navigation safe without treating a token alone
+  // (or a loading screen disappearing during a redirect) as authentication.
+  await expect(page).not.toHaveURL(/\/login(?:\?|$)/);
+  await expect(page.locator(`a[href="/${role}/dashboard"]`).first()).toBeVisible({
+    timeout: 15_000,
+  });
 }
 
 /** Post-login redirect destination per role (see app/login/page.jsx). */

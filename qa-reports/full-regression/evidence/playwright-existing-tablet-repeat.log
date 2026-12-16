@@ -1,0 +1,70 @@
+
+Running 3 tests using 1 worker
+
+  ✘  1 [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens (18.3s)
+  ✓  2 [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens (4.6s)
+  ✘  3 [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens (17.9s)
+
+
+  1) [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Email Notifications & Verification')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Email Notifications & Verification') with timeout 15000ms
+      - waiting for getByText('Email Notifications & Verification')
+
+
+      75 |     await login(page, "parent", "parent", "TESTADM1");
+      76 |     await page.goto("/parent/profile");
+    > 77 |     await expect(page.getByText("Email Notifications & Verification")).toBeVisible({
+         |                                                                        ^
+      78 |       timeout: 15_000,
+      79 |     });
+      80 |     await expect(page.getByRole("switch", { name: /Optional email notifications/i })).toBeVisible();
+        at C:\Users\Lap1623\rosary-frontend\e2e\responsive.spec.js:77:72
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\responsive-Responsive-layo-6a7a3-eferences-fit-small-screens-tablet\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\responsive-Responsive-layo-6a7a3-eferences-fit-small-screens-tablet\error-context.md
+
+  2) [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Email Notifications & Verification')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Email Notifications & Verification') with timeout 15000ms
+      - waiting for getByText('Email Notifications & Verification')
+
+
+      75 |     await login(page, "parent", "parent", "TESTADM1");
+      76 |     await page.goto("/parent/profile");
+    > 77 |     await expect(page.getByText("Email Notifications & Verification")).toBeVisible({
+         |                                                                        ^
+      78 |       timeout: 15_000,
+      79 |     });
+      80 |     await expect(page.getByRole("switch", { name: /Optional email notifications/i })).toBeVisible();
+        at C:\Users\Lap1623\rosary-frontend\e2e\responsive.spec.js:77:72
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\responsive-Responsive-layo-6a7a3-eferences-fit-small-screens-tablet-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\responsive-Responsive-layo-6a7a3-eferences-fit-small-screens-tablet-repeat2\error-context.md
+
+  2 failed
+    [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens 
+    [tablet] › e2e\responsive.spec.js:73:3 › Responsive layout verification › parent email preferences fit small screens 
+  1 passed (1.2m)

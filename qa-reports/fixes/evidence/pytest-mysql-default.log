@@ -1,0 +1,526 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\Lap1623\rosary-backend
+plugins: anyio-4.15.0
+collected 174 items
+
+tests\test_admin_account_protection.py ........                          [  4%]
+tests\test_admin_authorization.py .....                                  [  7%]
+tests\test_admin_student_login_creation.py ..                            [  8%]
+tests\test_admin_teacher_dob_password.py .                               [  9%]
+tests\test_admin_workflows.py ..........                                 [ 14%]
+tests\test_auth_dob_login.py ..........                                  [ 20%]
+tests\test_automatic_event_email.py ......                               [ 24%]
+tests\test_automatic_homework_email.py .....                             [ 27%]
+tests\test_email_smoke_test.py ....                                      [ 29%]
+tests\test_email_worker_reliability.py ......FFF.F.                    [ 36%]
+tests\test_error_logging.py .....                                        [ 39%]
+tests\test_exam_schedule_window.py .......                               [ 43%]
+tests\test_health.py ..                                                  [ 44%]
+tests\test_login_rate_limit.py ..                                        [ 45%]
+tests\test_mysql_integration.py .....                                    [ 48%]
+tests\test_notification_idempotency_race.py .....                        [ 51%]
+tests\test_operational_email_policy.py ...F..F                           [ 55%]
+tests\test_parent_email_lifecycle.py .                                   [ 55%]
+tests\test_parent_email_notifications.py ...F..                          [ 59%]
+tests\test_parent_email_preferences.py .........                         [ 64%]
+tests\test_parent_workflows.py .............                             [ 71%]
+tests\test_role_permissions.py ...........                               [ 78%]
+tests\test_schema_validation.py .........                                [ 83%]
+tests\test_staff_notifications.py ...............                        [ 91%]
+tests\test_student_date_of_birth.py .....                                [ 94%]
+tests\test_teacher_workflows.py .........                                [100%]
+
+================================== FAILURES ===================================
+_ EmailWorkerReliabilityTests.test_connection_and_timeout_failures_are_retryable (error='ConnectionError') _
+
+self = <test_email_worker_reliability.EmailWorkerReliabilityTests testMethod=test_connection_and_timeout_failures_are_retryable>
+
+    def test_connection_and_timeout_failures_are_retryable(self):
+        for error in (ConnectionError("synthetic connection failure"), TimeoutError("synthetic timeout")):
+            with self.subTest(error=error.__class__.__name__):
+                db = SessionLocal()
+                try:
+                    _, delivery_id = self._queue_delivery(db)
+                    with patch.dict(os.environ, WORKER_ENV, clear=False):
+                        result = process_email_queue(db, transport=RaisingTransport(error))
+>                   self.assertEqual(result["retried"], 1)
+E                   AssertionError: 0 != 1
+
+tests\test_email_worker_reliability.py:172: AssertionError
+_ EmailWorkerReliabilityTests.test_connection_and_timeout_failures_are_retryable (error='TimeoutError') _
+
+self = <test_email_worker_reliability.EmailWorkerReliabilityTests testMethod=test_connection_and_timeout_failures_are_retryable>
+
+    def test_connection_and_timeout_failures_are_retryable(self):
+        for error in (ConnectionError("synthetic connection failure"), TimeoutError("synthetic timeout")):
+            with self.subTest(error=error.__class__.__name__):
+                db = SessionLocal()
+                try:
+                    _, delivery_id = self._queue_delivery(db)
+                    with patch.dict(os.environ, WORKER_ENV, clear=False):
+                        result = process_email_queue(db, transport=RaisingTransport(error))
+>                   self.assertEqual(result["retried"], 1)
+E                   AssertionError: 2 != 1
+
+tests\test_email_worker_reliability.py:172: AssertionError
+___ EmailWorkerReliabilityTests.test_permanent_smtp_failure_does_not_retry ____
+
+self = <test_email_worker_reliability.EmailWorkerReliabilityTests testMethod=test_permanent_smtp_failure_does_not_retry>
+
+    def test_permanent_smtp_failure_does_not_retry(self):
+        db = SessionLocal()
+        try:
+            _, delivery_id = self._queue_delivery(db)
+            recipient = db.get(EmailDelivery, delivery_id).email
+            permanent = RaisingTransport(
+                smtplib.SMTPRecipientsRefused({recipient: (550, b"rejected")})
+            )
+            with patch.dict(os.environ, WORKER_ENV, clear=False):
+                result = process_email_queue(db, transport=permanent)
+            delivery = db.get(EmailDelivery, delivery_id)
+>           self.assertEqual(result["failed"], 1)
+E           AssertionError: 0 != 1
+
+tests\test_email_worker_reliability.py:156: AssertionError
+_____ EmailWorkerReliabilityTests.test_provider_error_redacts_credentials _____
+
+self = <test_email_worker_reliability.EmailWorkerReliabilityTests testMethod=test_provider_error_redacts_credentials>
+
+    def test_provider_error_redacts_credentials(self):
+        db = SessionLocal()
+        try:
+            _, delivery_id = self._queue_delivery(db, max_attempts=1)
+            secret = "synthetic-smtp-secret"
+            username = "synthetic-smtp-user"
+            transport = RaisingTransport(
+                RuntimeError(f"login failed for {username} password={secret}")
+            )
+            env = {
+                **WORKER_ENV,
+                "SMTP_USERNAME": username,
+                "SMTP_PASSWORD": secret,
+            }
+            with patch.dict(os.environ, env, clear=False):
+                process_email_queue(db, transport=transport)
+            error = db.get(EmailDelivery, delivery_id).last_error
+>           self.assertNotIn(secret, error)
+E           TypeError: argument of type 'NoneType' is not iterable
+
+tests\test_email_worker_reliability.py:243: TypeError
+__ EmailWorkerReliabilityTests.test_smtp_authentication_failure_is_permanent __
+
+self = <test_email_worker_reliability.EmailWorkerReliabilityTests testMethod=test_smtp_authentication_failure_is_permanent>
+
+    def test_smtp_authentication_failure_is_permanent(self):
+        db = SessionLocal()
+        try:
+            _, delivery_id = self._queue_delivery(db)
+            error = smtplib.SMTPAuthenticationError(535, b"synthetic auth failure")
+            with patch.dict(os.environ, WORKER_ENV, clear=False):
+                result = process_email_queue(db, transport=RaisingTransport(error))
+>           self.assertEqual(result["failed"], 1)
+E           AssertionError: 0 != 1
+
+tests\test_email_worker_reliability.py:184: AssertionError
+__ EmailWorkerReliabilityTests.test_temporary_failure_retries_then_succeeds ___
+
+self = <test_email_worker_reliability.EmailWorkerReliabilityTests testMethod=test_temporary_failure_retries_then_succeeds>
+
+    def test_temporary_failure_retries_then_succeeds(self):
+        db = SessionLocal()
+        try:
+            batch_id, delivery_id = self._queue_delivery(db)
+            temporary = RaisingTransport(smtplib.SMTPDataError(451, b"try later"))
+            with patch.dict(os.environ, WORKER_ENV, clear=False):
+                first = process_email_queue(db, transport=temporary)
+>           self.assertEqual(first["retried"], 1)
+E           AssertionError: 0 != 1
+
+tests\test_email_worker_reliability.py:129: AssertionError
+_ OperationalEmailPolicyTests.test_permanent_recipient_rejection_creates_suppression _
+
+self = <test_operational_email_policy.OperationalEmailPolicyTests testMethod=test_permanent_recipient_rejection_creates_suppression>
+
+    def test_permanent_recipient_rejection_creates_suppression(self):
+        class RecipientRefusedTransport:
+            def send(self, recipient, *_args, **_kwargs):
+                raise smtplib.SMTPRecipientsRefused(
+                    {recipient: (550, b"synthetic mailbox unavailable")}
+                )
+    
+        db = SessionLocal()
+        try:
+            parent = db.get(User, self.ids["parent"])
+            env = {
+                "EMAIL_NOTIFICATIONS_ENABLED": "true",
+                "EMAIL_HOMEWORK_NOTIFICATIONS_ENABLED": "true",
+                "EMAIL_OPERATIONAL_NOTIFICATIONS_ENABLED": "false",
+                "EMAIL_AUTOMATION_TEST_MODE": "false",
+                "EMAIL_TRANSPORT": "mock",
+            }
+            with patch.dict(os.environ, env, clear=False):
+                queued = queue_parent_event_email(
+                    db,
+                    event_type="HOMEWORK",
+                    reference_key=f"bounce-{uuid.uuid4()}",
+                    parent_ids=[parent.id],
+                    created_by=self.ids["teacher"],
+                    title="Bounce",
+                    message=f"{self.prefix} bounce",
+                )
+                db.commit()
+                result = process_email_queue(
+                    db, transport=RecipientRefusedTransport()
+                )
+>           self.assertEqual(result["failed"], 1)
+E           AssertionError: 0 != 1
+
+tests\test_operational_email_policy.py:356: AssertionError
+_ OperationalEmailPolicyTests.test_worker_honors_allowlist_or_policy_revocation_after_queueing _
+
+self = <test_operational_email_policy.OperationalEmailPolicyTests testMethod=test_worker_honors_allowlist_or_policy_revocation_after_queueing>
+
+    def test_worker_honors_allowlist_or_policy_revocation_after_queueing(self):
+        db = SessionLocal()
+        try:
+            parent = db.get(User, self.ids["parent"])
+            parent.email_verified_at = None
+            parent.email_notifications_enabled = False
+            queue_env = {
+                **BASE_OPERATIONAL_ENV,
+                "EMAIL_AUTOMATION_TEST_MODE": "true",
+                "EMAIL_HOMEWORK_TEST_RECIPIENTS": parent.email,
+            }
+            with patch.dict(os.environ, queue_env, clear=False):
+                queued = queue_parent_event_email(
+                    db,
+                    event_type="HOMEWORK",
+                    reference_key=f"recheck-{uuid.uuid4()}",
+                    parent_ids=[parent.id],
+                    created_by=self.ids["teacher"],
+                    title="Recheck",
+                    message=f"{self.prefix} recheck",
+                )
+                db.commit()
+            self.assertEqual(queued.queued_count, 1)
+    
+            blocked_env = {
+                **queue_env,
+                "EMAIL_HOMEWORK_TEST_RECIPIENTS": "",
+            }
+            transport = MockEmailTransport()
+            with patch.dict(os.environ, blocked_env, clear=False):
+                result = process_email_queue(db, transport=transport)
+>           self.assertEqual(result["failed"], 1)
+E           AssertionError: 0 != 1
+
+tests\test_operational_email_policy.py:228: AssertionError
+_ ParentEmailNotificationTests.test_preview_students_siblings_and_email_deduplication _
+
+self = <sqlalchemy.engine.base.Connection object at 0x00000240C5ECB6B0>
+dialect = <sqlalchemy.dialects.mysql.pymysql.MySQLDialect_pymysql object at 0x00000240C2A97650>
+context = <sqlalchemy.dialects.mysql.mysqldb.MySQLExecutionContext_mysqldb object at 0x00000240C5EC9F70>
+statement = <sqlalchemy.dialects.mysql.mysqldb.MySQLCompiler_mysqldb object at 0x00000240C59E47A0>
+parameters = [{'email': 'PAR_TEST@EXAMPLE.COM', 'users_id': 5}]
+
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Any]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call.
+    
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+    
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+    
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+    
+        effective_parameters: Optional[_AnyExecuteParams]
+    
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+    
+        if self._has_events or self.engine._has_events:
+            for fn in self.dispatch.before_cursor_execute:
+                str_statement, effective_parameters = fn(
+                    self,
+                    cursor,
+                    str_statement,
+                    effective_parameters,
+                    context,
+                    context.executemany,
+                )
+    
+        if self._echo:
+            self._log_info(str_statement)
+    
+            stats = context._get_cache_stats()
+    
+            if not self.engine.hide_parameters:
+                self._log_info(
+                    "[%s] %r",
+                    stats,
+                    sql_util._repr_params(
+                        effective_parameters,
+                        batches=10,
+                        ismulti=context.executemany,
+                    ),
+                )
+            else:
+                self._log_info(
+                    "[%s] [SQL parameters hidden due to hide_parameters=True]",
+                    stats,
+                )
+    
+        evt_handled: bool = False
+        try:
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+
+venv\Lib\site-packages\sqlalchemy\engine\base.py:1969: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+venv\Lib\site-packages\sqlalchemy\engine\default.py:952: in do_execute
+    cursor.execute(statement, parameters)
+venv\Lib\site-packages\pymysql\cursors.py:159: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\pymysql\cursors.py:330: in _query
+    conn.query(q)
+venv\Lib\site-packages\pymysql\connections.py:582: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\pymysql\connections.py:847: in _read_query_result
+    result.read()
+venv\Lib\site-packages\pymysql\connections.py:1245: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\pymysql\connections.py:803: in _read_packet
+    packet.raise_for_error()
+venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff&\x04#23000Duplicate entry 'PAR_TEST@EXAMPLE.COM' for key 'users.ix_users_email'"
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        sqlstate = None
+        if data[3] == 0x23:  # '#'
+            sqlstate = data[4:9].decode()
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval, sqlstate=sqlstate)
+E       pymysql.err.IntegrityError: (1062, "Duplicate entry 'PAR_TEST@EXAMPLE.COM' for key 'users.ix_users_email'")
+
+venv\Lib\site-packages\pymysql\err.py:154: IntegrityError
+
+The above exception was the direct cause of the following exception:
+
+self = <test_parent_email_notifications.ParentEmailNotificationTests testMethod=test_preview_students_siblings_and_email_deduplication>
+
+    def test_preview_students_siblings_and_email_deduplication(self):
+        admin = self.tokens["admin"]
+        students = self.post(
+            "/api/v1/admin/notifications/preview",
+            admin,
+            json={
+                "target_type": "STUDENTS",
+                "student_ids": [self.ids["s1"], self.ids["s2"]],
+            },
+        )
+        self.assertEqual(students.status_code, 200, students.text)
+        self.assertEqual(students.json()["recipient_count"], 1)
+        self.assertEqual(students.json()["email_recipient_count"], 1)
+        self.assertEqual(students.json()["excluded_email_recipient_count"], 0)
+    
+        db = SessionLocal()
+        try:
+            parent = db.get(User, self.ids["parent"])
+            other = db.get(User, self.ids["other_parent"])
+            original = other.email
+            other.email = parent.email.upper()
+>           db.commit()
+
+tests\test_parent_email_notifications.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+venv\Lib\site-packages\sqlalchemy\orm\session.py:2035: in commit
+    trans.commit(_to_root=True)
+<string>:2: in commit
+    ???
+venv\Lib\site-packages\sqlalchemy\orm\state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\sqlalchemy\orm\session.py:1316: in commit
+    self._prepare_impl()
+<string>:2: in _prepare_impl
+    ???
+venv\Lib\site-packages\sqlalchemy\orm\state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\sqlalchemy\orm\session.py:1290: in _prepare_impl
+    self.session.flush()
+venv\Lib\site-packages\sqlalchemy\orm\session.py:4353: in flush
+    self._flush(objects)
+venv\Lib\site-packages\sqlalchemy\orm\session.py:4488: in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\sqlalchemy\util\langhelpers.py:122: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+venv\Lib\site-packages\sqlalchemy\orm\session.py:4449: in _flush
+    flush_context.execute()
+venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:465: in execute
+    rec.execute(self)
+venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:641: in execute
+    util.preloaded.orm_persistence.save_obj(
+venv\Lib\site-packages\sqlalchemy\orm\persistence.py:86: in save_obj
+    _emit_update_statements(
+venv\Lib\site-packages\sqlalchemy\orm\persistence.py:913: in _emit_update_statements
+    c = connection.execute(
+venv\Lib\site-packages\sqlalchemy\engine\base.py:1421: in execute
+    return meth(
+venv\Lib\site-packages\sqlalchemy\sql\elements.py:526: in _execute_on_connection
+    return connection._execute_clauseelement(
+venv\Lib\site-packages\sqlalchemy\engine\base.py:1643: in _execute_clauseelement
+    ret = self._execute_context(
+venv\Lib\site-packages\sqlalchemy\engine\base.py:1848: in _execute_context
+    return self._exec_single_context(
+venv\Lib\site-packages\sqlalchemy\engine\base.py:1988: in _exec_single_context
+    self._handle_dbapi_exception(
+venv\Lib\site-packages\sqlalchemy\engine\base.py:2365: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+venv\Lib\site-packages\sqlalchemy\engine\base.py:1969: in _exec_single_context
+    self.dialect.do_execute(
+venv\Lib\site-packages\sqlalchemy\engine\default.py:952: in do_execute
+    cursor.execute(statement, parameters)
+venv\Lib\site-packages\pymysql\cursors.py:159: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\pymysql\cursors.py:330: in _query
+    conn.query(q)
+venv\Lib\site-packages\pymysql\connections.py:582: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\pymysql\connections.py:847: in _read_query_result
+    result.read()
+venv\Lib\site-packages\pymysql\connections.py:1245: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv\Lib\site-packages\pymysql\connections.py:803: in _read_packet
+    packet.raise_for_error()
+venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff&\x04#23000Duplicate entry 'PAR_TEST@EXAMPLE.COM' for key 'users.ix_users_email'"
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        sqlstate = None
+        if data[3] == 0x23:  # '#'
+            sqlstate = data[4:9].decode()
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval, sqlstate=sqlstate)
+E       sqlalchemy.exc.IntegrityError: (pymysql.err.IntegrityError) (1062, "Duplicate entry 'PAR_TEST@EXAMPLE.COM' for key 'users.ix_users_email'")
+E       [SQL: UPDATE users SET email=%(email)s WHERE users.id = %(users_id)s]
+E       [SQL parameters hidden due to hide_parameters=True]
+E       (Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+venv\Lib\site-packages\pymysql\err.py:154: IntegrityError
+============================== warnings summary ===============================
+venv\Lib\site-packages\starlette\testclient.py:53
+  C:\Users\Lap1623\rosary-backend\venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SUBFAILED(error='ConnectionError') tests/test_email_worker_reliability.py::EmailWorkerReliabilityTests::test_connection_and_timeout_failures_are_retryable
+SUBFAILED(error='TimeoutError') tests/test_email_worker_reliability.py::EmailWorkerReliabilityTests::test_connection_and_timeout_failures_are_retryable
+FAILED tests/test_email_worker_reliability.py::EmailWorkerReliabilityTests::test_permanent_smtp_failure_does_not_retry
+FAILED tests/test_email_worker_reliability.py::EmailWorkerReliabilityTests::test_provider_error_redacts_credentials
+FAILED tests/test_email_worker_reliability.py::EmailWorkerReliabilityTests::test_smtp_authentication_failure_is_permanent
+FAILED tests/test_email_worker_reliability.py::EmailWorkerReliabilityTests::test_temporary_failure_retries_then_succeeds
+FAILED tests/test_operational_email_policy.py::OperationalEmailPolicyTests::test_permanent_recipient_rejection_creates_suppression
+FAILED tests/test_operational_email_policy.py::OperationalEmailPolicyTests::test_worker_honors_allowlist_or_policy_revocation_after_queueing
+FAILED tests/test_parent_email_notifications.py::ParentEmailNotificationTests::test_preview_students_siblings_and_email_deduplication
+================== 9 failed, 167 passed, 1 warning in 58.13s ==================

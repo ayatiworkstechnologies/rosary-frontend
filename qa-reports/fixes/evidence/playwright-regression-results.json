@@ -1,0 +1,3096 @@
+{
+  "config": {
+    "argv": [
+      "C:\\nvm4w\\nodejs\\node.exe",
+      "C:\\Users\\Lap1623\\rosary-frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "-c",
+      "qa-reports/full-regression/suites/e2e/playwright.regression.config.js"
+    ],
+    "configFile": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e\\playwright.regression.config.js",
+    "rootDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/(cross-browser|flows)\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/cross-browser\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/cross-browser\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "vp-375x812",
+        "name": "vp-375x812",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "vp-390x844",
+        "name": "vp-390x844",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "vp-768x1024",
+        "name": "vp-768x1024",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "vp-1024x768",
+        "name": "vp-1024x768",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "vp-1440x900",
+        "name": "vp-1440x900",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/evidence/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "vp-1920x1080",
+        "name": "vp-1920x1080",
+        "testDir": "C:/Users/Lap1623/rosary-frontend/qa-reports/full-regression/suites/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/responsive\\.spec\\.js/"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "vp-375x812",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 375,
+            "height": 812
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "vp-375x812"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "vp-390x844",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "vp-390x844"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "vp-768x1024",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 768,
+            "height": 1024
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "vp-768x1024"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "vp-1024x768",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1024,
+            "height": 768
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "vp-1024x768"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "vp-1440x900",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "vp-1440x900"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "vp-1920x1080",
+        "testDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "snapshotDir": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3100",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "vp-1920x1080"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-regression-results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-html-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "cross-browser.spec.js",
+      "file": "cross-browser.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "admin: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9875,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:09.224Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-8e25e895014701ceee6d",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "teacher: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7253,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:19.552Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-723f2b9e4f811f513058",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "parent: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7045,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:26.833Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-21ed1317419c8b5f2655",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "invalid credentials show an error and stay on /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1409,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:33.902Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMSAoVW5hdXRob3JpemVkKSIsCiAgICAiQVBJIEVycm9yOiB7c3RhdHVzOiA0MDEsIGRhdGE6IE9iamVjdCwgdXJsOiAvYXV0aC9sb2dpbn0iLAogICAgIkxvZ2luIGVycm9yOiBBeGlvc0Vycm9yOiBSZXF1ZXN0IGZhaWxlZCB3aXRoIHN0YXR1cyBjb2RlIDQwMVxuICAgIGF0IGVaIChodHRwOi8vMTI3LjAuMC4xOjMxMDAvX25leHQvc3RhdGljL2NodW5rcy8wOXpvYTdubm9uZ2R3LmpzOjE6MjM3MTApXG4gICAgYXQgWE1MSHR0cFJlcXVlc3QuYiAoaHR0cDovLzEyNy4wLjAuMTozMTAwL19uZXh0L3N0YXRpYy9jaHVua3MvMDl6b2E3bm5vbmdkdy5qczoxOjMwNjU2KVxuICAgIGF0IHRELnJlcXVlc3QgKGh0dHA6Ly8xMjcuMC4wLjE6MzEwMC9fbmV4dC9zdGF0aWMvY2h1bmtzLzA5em9hN25ub25nZHcuanM6MTo0Mzc5OSlcbiAgICBhdCBhc3luYyByIChodHRwOi8vMTI3LjAuMC4xOjMxMDAvX25leHQvc3RhdGljL2NodW5rcy8wOWI3cm5qNzl0eDFrLmpzOjM6NDI2IgogIF0sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-5633873f525ee3198afc",
+          "file": "cross-browser.spec.js",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "expired/garbage token is rejected and user returns to /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2096,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:35.335Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMSAoVW5hdXRob3JpemVkKSIsCiAgICAiQVBJIEVycm9yOiB7c3RhdHVzOiA0MDEsIGRhdGE6IE9iamVjdCwgdXJsOiAvYXV0aC9tZX0iLAogICAgIkF1dGhlbnRpY2F0aW9uIGVycm9yOiBBeGlvc0Vycm9yOiBSZXF1ZXN0IGZhaWxlZCB3aXRoIHN0YXR1cyBjb2RlIDQwMVxuICAgIGF0IGVaIChodHRwOi8vMTI3LjAuMC4xOjMxMDAvX25leHQvc3RhdGljL2NodW5rcy8wOXpvYTdubm9uZ2R3LmpzOjE6MjM3MTApXG4gICAgYXQgWE1MSHR0cFJlcXVlc3QuYiAoaHR0cDovLzEyNy4wLjAuMTozMTAwL19uZXh0L3N0YXRpYy9jaHVua3MvMDl6b2E3bm5vbmdkdy5qczoxOjMwNjU2KVxuICAgIGF0IHRELnJlcXVlc3QgKGh0dHA6Ly8xMjcuMC4wLjE6MzEwMC9fbmV4dC9zdGF0aWMvY2h1bmtzLzA5em9hN25ub25nZHcuanM6MTo0Mzc5OSlcbiAgICBhdCBhc3luYyBuIChodHRwOi8vMTI3LjAuMC4xOjMxMDAvX25leHQvc3RhdGljL2NodW5rcy8zNmV6ajJnNDhnNGYzIgogIF0sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-2f65a73770331bce2261",
+          "file": "cross-browser.spec.js",
+          "line": 60,
+          "column": 1
+        },
+        {
+          "title": "unauthenticated deep link redirects to /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1457,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:37.460Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-d7a0eef41c59f06465eb",
+          "file": "cross-browser.spec.js",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "forgot-password link leads to a usable recovery path",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "page-text",
+                  "description": "ROSARY SCHOOL\n\nForgot your password?\n\nPasswords can't be reset online. The school office can set a new one for you.\n\n1\nContact the school office\n\nVisit or call the office, and ask for a Rosary School "
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1006,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:38.961Z",
+                  "annotations": [
+                    {
+                      "type": "page-text",
+                      "description": "ROSARY SCHOOL\n\nForgot your password?\n\nPasswords can't be reset online. The school office can set a new one for you.\n\n1\nContact the school office\n\nVisit or call the office, and ask for a Rosary School "
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-dd909397337985d39345",
+          "file": "cross-browser.spec.js",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "admin: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21784,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:23.426Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkRhc2hib2FyZCBhY3Rpdml0eSBsb2FkaW5nIGVycm9yOiBKU0hhbmRsZUBvYmplY3QiLAogICAgIkFkbWluIGRhc2hib2FyZCBBUEkgZXJyb3I6IEpTSGFuZGxlQG9iamVjdCIsCiAgICAiRGFzaGJvYXJkIGxvYWRpbmcgZXJyb3I6IEpTSGFuZGxlQG9iamVjdCIsCiAgICAiQWRtaW4gZGFzaGJvYXJkIEFQSSBlcnJvcjogSlNIYW5kbGVAb2JqZWN0IiwKICAgICJEYXNoYm9hcmQgbG9hZGluZyBlcnJvcjogSlNIYW5kbGVAb2JqZWN0IiwKICAgICJEYXNoYm9hcmQgYWN0aXZpdHkgbG9hZGluZyBlcnJvcjogSlNIYW5kbGVAb2JqZWN0IiwKICAgICJBUEkgTmV0d29yayBFcnJvcjogSlNIYW5kbGVAb2JqZWN0IgogIF0sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-64cc57d44f45e5d80556",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "teacher: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10602,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:47.208Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkFQSSBOZXR3b3JrIEVycm9yOiBKU0hhbmRsZUBvYmplY3QiLAogICAgIkZhaWxlZCB0byBsb2FkIGNsYXNzIHN0dWRlbnRzOiBFcnJvciIsCiAgICAiQVBJIE5ldHdvcmsgRXJyb3I6IEpTSGFuZGxlQG9iamVjdCIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVjZW50IGhvbWV3b3JrOiBFcnJvciIsCiAgICAiQVBJIE5ldHdvcmsgRXJyb3I6IEpTSGFuZGxlQG9iamVjdCIsCiAgICAiRmFpbGVkIHRvIGxvYWQgY2xhc3Mgc3R1ZGVudHM6IEVycm9yIiwKICAgICJBUEkgTmV0d29yayBFcnJvcjogSlNIYW5kbGVAb2JqZWN0IiwKICAgICJGYWlsZWQgdG8gbG9hZCByZWNlbnQgaG9tZXdvcms6IEVycm9yIgogIF0sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-9e25e2b294883ca679e4",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "parent: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12392,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:57.842Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkFQSSBOZXR3b3JrIEVycm9yOiBKU0hhbmRsZUBvYmplY3QiLAogICAgIlBhcmVudCBkYXNoYm9hcmQ6IEVycm9yIgogIF0sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-3ef361cc67a49f4e175b",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "invalid credentials show an error and stay on /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2371,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:30:10.266Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkFQSSBFcnJvcjogSlNIYW5kbGVAb2JqZWN0IiwKICAgICJMb2dpbiBlcnJvcjogRXJyb3IiCiAgXSwKICAic2VydmVyRXJyb3JzIjogW10sCiAgInJlcXVlc3RGYWlsdXJlcyI6IFtdCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-395a84fd801c028bff34",
+          "file": "cross-browser.spec.js",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "expired/garbage token is rejected and user returns to /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3115,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:30:12.658Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkFQSSBFcnJvcjogSlNIYW5kbGVAb2JqZWN0IiwKICAgICJBdXRoZW50aWNhdGlvbiBlcnJvcjogRXJyb3IiCiAgXSwKICAic2VydmVyRXJyb3JzIjogW10sCiAgInJlcXVlc3RGYWlsdXJlcyI6IFtdCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-a221ad2d8b22c482f10a",
+          "file": "cross-browser.spec.js",
+          "line": 60,
+          "column": 1
+        },
+        {
+          "title": "unauthenticated deep link redirects to /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2467,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:30:15.791Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-2b2058b5695b40821a51",
+          "file": "cross-browser.spec.js",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "forgot-password link leads to a usable recovery path",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "page-text",
+                  "description": "ROSARY SCHOOL\n\nForgot your password?\n\nPasswords can't be reset online. The school office can set a new one for you.\n\n1\nContact the school office\n\nVisit or call the office, and ask for a Rosary School "
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1583,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:30:18.278Z",
+                  "annotations": [
+                    {
+                      "type": "page-text",
+                      "description": "ROSARY SCHOOL\n\nForgot your password?\n\nPasswords can't be reset online. The school office can set a new one for you.\n\n1\nContact the school office\n\nVisit or call the office, and ask for a Rosary School "
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-086754564aaf54e5bce7",
+          "file": "cross-browser.spec.js",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "admin: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 22628,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:30:22.203Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkRhc2hib2FyZCBhY3Rpdml0eSBsb2FkaW5nIGVycm9yOiBUeXBlRXJyb3I6IExvYWQgZmFpbGVkIiwKICAgICJBZG1pbiBkYXNoYm9hcmQgQVBJIGVycm9yOiBUeXBlRXJyb3I6IExvYWQgZmFpbGVkIiwKICAgICJEYXNoYm9hcmQgbG9hZGluZyBlcnJvcjogVHlwZUVycm9yOiBMb2FkIGZhaWxlZCIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vcmVzdWx0cz9fcnNjPWNkdURUUHR2MFVJWWxHOVkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2NpcmN1bGFycz9fcnNjPWNkdURUUHR2MFVJWWxHOVkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2NhbGVuZGFyP19yc2M9Y2R1RFRQdHYwVUlZbEc5WSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vdXNlcnM/X3JzYz1jZHVEVFB0djBVSVlsRzlZIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9ub3RpZmljYXRpb25zP19yc2M9Y2R1RFRQdHYwVUlZbEc5WSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZG93bmxvYWRzP19yc2M9Y2R1RFRQdHYwVUlZbEc5WSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vc3R1ZGVudHMvYWRkP19yc2M9Y2R1RFRQdHYwVUlZbEc5WSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vdGVhY2hlcnMvYWRkP19yc2M9Y2R1RFRQdHYwVUlZbEc5WSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2lyY3VsYXJzL2FkZD9fcnNjPWNkdURUUHR2MFVJWWxHOVkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2V4YW1zP2NyZWF0ZT0xJl9yc2M9Y2R1RFRQdHYwVUlZbEc5WSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZGFzaGJvYXJkP19yc2M9WEQtb3psMlgtVFhBWVdjSyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2xhc3Nlcz9fcnNjPUxFZGZ4RmMyYzRjZXpCb0wgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3N0dWRlbnRzP19yc2M9R3B4UXViZE9KUWU1MGgyUiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vdGVhY2hlcnM/X3JzYz1ZSXV3cV9LWDVUMXZpdHEzIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jbGFzc2VzP19yc2M9ZVZHMGJIMGZrU1dRb1AxWiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vc3R1ZGVudHM/X3JzYz1nR2gwclpYaTlhWXJwYnh4IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi90ZWFjaGVycz9fcnNjPUNCaldVUlJGek1jNEJmWjMgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3BhcmVudC1saW5raW5nP19yc2M9Nk9XNTI4UXJUa2V6WE1XWiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZmVlcz9fcnNjPU53elNJMjJ4OHVnMnpYVEsgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2V4YW1zP19yc2M9X0hoMjREZ2JmYjNSaHpqWCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbS1zY2hlZHVsZXM/X3JzYz02M3U0LU44QWowR09TT2JnIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9yZXN1bHRzP19yc2M9ZzZLTHRBYTRVZ0lJZU13SCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAiTG9hZCB0ZWFjaGVycyBlcnJvcjogVHlwZUVycm9yOiBMb2FkIGZhaWxlZCIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vbm90aWZpY2F0aW9ucz9fcnNjPVMwTW1Ta3ZxSHAwdURzZm0gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2Rvd25sb2Fkcz9fcnNjPVMwTW1Ta3ZxSHAwdURzZm0gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3RlYWNoZXJzL2FkZD9fcnNjPVMwTW1Ta3ZxSHAwdURzZm0gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2Rhc2hib2FyZD9fcnNjPVBSV2VzSC1neE1UX2U4c2EgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2NsYXNzZXM/X3JzYz11cDVfUkthWEhNdWJUS2x3IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9zdHVkZW50cz9fcnNjPVpTZ3l2aEtiNGNvQ1V4WEcgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3RlYWNoZXJzP19yc2M9Y0pwX3NSRFYtRHk1MDV2byBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vcGFyZW50LWxpbmtpbmc/X3JzYz11SXdzNENLSUR5T3U1LUVoIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9mZWVzP19yc2M9NTFRRXNRYnpYLU1KOUp6ZSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbXM/X3JzYz02ODhZTWc0VHhDMmtzNUZaIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9leGFtLXNjaGVkdWxlcz9fcnNjPU5HbXV6Qlptbmx2ZHRwc1kgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2NsYXNzZXMvYWRkP19yc2M9M2tHeFZ5QWl5WEdyWnNEZCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2xhc3Nlcy8xL2VkaXQ/X3JzYz0zUjJ6X21UVUcyekdrMTlWIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jbGFzc2VzLzIvZWRpdD9fcnNjPTNSMnpfbVRVRzJ6R2sxOVYgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2Rhc2hib2FyZD9fcnNjPUZESVVGcThUY0tqNExJMzIgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2NsYXNzZXM/X3JzYz15TTE0dlR3UTVQakFFeTJDIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9zdHVkZW50cz9fcnNjPTl5SE5Pcnp0UlpJUFpPeUUgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3RlYWNoZXJzP19yc2M9cU9XLXRIdnIyV2dGdWdiaSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vcGFyZW50LWxpbmtpbmc/X3JzYz1ndHJOd0poVC13R0poU3d0IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9mZWVzP19yc2M9WVAxWXAycUlfdFNqeWhRRyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbXM/X3JzYz1BbXdSa2hBRFNyM1FKRC0zIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9leGFtLXNjaGVkdWxlcz9fcnNjPXI5RmlETER6ZmQ5ZlRIS3YgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3Jlc3VsdHM/X3JzYz0tM1Z1N3M5Tmw1bnJnc2RmIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jaXJjdWxhcnM/X3JzYz1LZkkyQ3dWcFpvVzFoRENIIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jbGFzc2VzP19yc2M9RzFrYW8yeHNzcm9ZRnFaWSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vc3R1ZGVudHM/X3JzYz10TXZuUGRETVVVWldXRU9iIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi90ZWFjaGVycz9fcnNjPUwwcWlJemFMS0xWWTlGVlQgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3BhcmVudC1saW5raW5nP19yc2M9SmFFbVBhVGxZd1JVbGc4ZiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbXM/X3JzYz16U1JiZnNHNEVVZmVPWmRWIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9leGFtLXNjaGVkdWxlcz9fcnNjPWJYRG1wRzUzYmdOX3VpNFIgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3Jlc3VsdHM/X3JzYz1CNWZRMnB1dlNvNTFJOWdDIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jaXJjdWxhcnM/X3JzYz1qMm1oblpaYWVrSURabEhHIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jYWxlbmRhcj9fcnNjPTctMUc1SjZ3MXRWSENXdEcgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3VzZXJzP19yc2M9VUo2eGRvakgwQ0NsZEdTWCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vbm90aWZpY2F0aW9ucz9fcnNjPXRoOXBUQkF0X0M2NUJzYy0gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2Rvd25sb2Fkcz9fcnNjPWJxampUMUliWWJrR19JSHcgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2Rvd25sb2Fkcz9fcnNjPTVhSWVROEZSQWxPYmUyVHYgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2NpcmN1bGFycy9hZGQ/X3JzYz01YUllUThGUkFsT2JlMlR2IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9kYXNoYm9hcmQ/X3JzYz1uQ2JUaUxjeHlTaDZyZlE4IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jbGFzc2VzP19yc2M9MmZ0ZGFvYjRlQ1RjOXZPeSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vc3R1ZGVudHM/X3JzYz0wZm1Jeng4SUM1U2dmeGhPIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi90ZWFjaGVycz9fcnNjPXdlMjBpem1MMVZlR09XRWkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3BhcmVudC1saW5raW5nP19yc2M9WkdkMUVKY0ZNUFEzTXZfbSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZmVlcz9fcnNjPVBSWkhnOVN4Yzd5UkxvVEEgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2V4YW1zP19yc2M9cDFXUGg0by1PLU8yemVXWSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbS1zY2hlZHVsZXM/X3JzYz1nNFBJdFI1RFFQMk5wTkJ1IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9yZXN1bHRzP19yc2M9VDNvTTR0RTBSaTB5WUFxdCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2lyY3VsYXJzP19yc2M9X25qTVBLd2J5M2I2T0x1MCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2FsZW5kYXI/X3JzYz1WWGt6bS1aQTdFYXRtVkx6IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi91c2Vycz9fcnNjPUN1X2hzUjVRS1F1NkN5WlEgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL25vdGlmaWNhdGlvbnM/X3JzYz0xRWhTTzV3Z2QxYjlDVHoxIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9kb3dubG9hZHM/X3JzYz0xRWhTTzV3Z2QxYjlDVHoxIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jYWxlbmRhci9hZGQ/X3JzYz0xRWhTTzV3Z2QxYjlDVHoxIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9kYXNoYm9hcmQ/X3JzYz1IdjR4TTlrRkhUTkZuU1JCIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jbGFzc2VzP19yc2M9MVdCanlDSW53cUtiWUpYOCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vc3R1ZGVudHM/X3JzYz1XRFo2STlnTUxSUGM2ZDVEIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi90ZWFjaGVycz9fcnNjPWNjdzFJUHA2eEt1eDJCaWkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3BhcmVudC1saW5raW5nP19yc2M9U0dXR0M2Mlo0aFNGSHNjOCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZmVlcz9fcnNjPVZ2aEdMSjBFaFBhTDBNeXMgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL2V4YW1zP19yc2M9M3hiTkdZWnREMEU1RTVibyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbS1zY2hlZHVsZXM/X3JzYz1OUVhLbFpDTDRuMEU2d0xLIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9yZXN1bHRzP19yc2M9dEx0amdKVUpieGZ6aGdicSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2lyY3VsYXJzP19yc2M9VVZCV2pDX1M2TTlDWmIwMyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2FsZW5kYXI/X3JzYz16RFo2djYzTFBRdlNNNWtGIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi91c2Vycz9fcnNjPVZtX0tvWk91NEo0NU5CQkMgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3Jlc3VsdHM/X3JzYz1VTXRRNHlwLWlxS2ZuSXFvIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jaXJjdWxhcnM/X3JzYz1VTXRRNHlwLWlxS2ZuSXFvIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jYWxlbmRhcj9fcnNjPVVNdFE0eXAtaXFLZm5JcW8gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3VzZXJzP19yc2M9VU10UTR5cC1pcUtmbklxbyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYmFja2VuZC9hcGkvdjEvYWRtaW4vcmVzdWx0cyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAiUmVzdWx0IGxvYWRpbmcgZXJyb3I6IFR5cGVFcnJvcjogTG9hZCBmYWlsZWQiLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL25vdGlmaWNhdGlvbnM/X3JzYz1kRDhGemFJZ1E0NVFodHltIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9kb3dubG9hZHM/X3JzYz1kRDhGemFJZ1E0NVFodHltIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9kYXNoYm9hcmQ/X3JzYz1TX0Y5RmlFZXNzR2JBQnA4IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jbGFzc2VzP19yc2M9TzJRU2FKTmFyNWVudGRKVCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vc3R1ZGVudHM/X3JzYz1jU0FrQWhjb0YwdlV5b2tIIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi90ZWFjaGVycz9fcnNjPTFGTGw4Vkp5X1dPUUJrZmogZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3BhcmVudC1saW5raW5nP19yc2M9ano0NUxPaldFQVlhVXhSbSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZmVlcz9fcnNjPUdsTm1nTW9jaWdxYWJ3NEkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgIkFQSSBOZXR3b3JrIEVycm9yOiB7bWVzc2FnZTogTmV0d29yayBFcnJvciwgYmFzZVVSTDogL2JhY2tlbmQvYXBpL3YxLCB1cmw6IC9hZG1pbi9leGFtLXNjaGVkdWxlc30iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3RlYWNoZXJzP19yc2M9Q2VXYVFHSTRYM2JmUWVlNyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vcGFyZW50LWxpbmtpbmc/X3JzYz1vWTRKS1JFSVg5SUxxRlZTIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9mZWVzP19yc2M9QnVZYks0R3g0clNRcVVfbSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbXM/X3JzYz00ZW9Zc2RjdGhua2VYNGllIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9yZXN1bHRzP19yc2M9dXlCRDNKTWlQeGVDLXlGYSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2lyY3VsYXJzP19yc2M9dXlCRDNKTWlQeGVDLXlGYSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vY2FsZW5kYXI/X3JzYz11eUJEM0pNaVB4ZUMteUZhIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi91c2Vycz9fcnNjPXV5QkQzSk1pUHhlQy15RmEgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgIlVzZXJzIGxvYWRpbmcgZXJyb3I6IFR5cGVFcnJvcjogTG9hZCBmYWlsZWQiLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3RlYWNoZXJzP19yc2M9SG5HUXpLS2Rtck1DS1FSaSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vcGFyZW50LWxpbmtpbmc/X3JzYz1kRW9ubE8xR1FnTnJqc21KIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9mZWVzP19yc2M9THJzei13OWdLMTZrZGFpSiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vZXhhbXM/X3JzYz1maEdVbTVEcllDTUt6VFNxIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9leGFtLXNjaGVkdWxlcz9fcnNjPTkxR0RNMlRBa2o4VzhRZjIgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3Jlc3VsdHM/X3JzYz1jYksxWURjZ21fcWtmUm8wIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jaXJjdWxhcnM/X3JzYz1ZcDNXTnBvRUY5OGppeENnIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9hZG1pbi9jYWxlbmRhcj9fcnNjPTRWdVhyNWhuaGlpN3V5TzkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL2FkbWluL3VzZXJzP19yc2M9MU9nNmdyemxWWl9oZGVmbCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvYWRtaW4vbm90aWZpY2F0aW9ucz9fcnNjPXk4U096YkI1MTVCdmxJN3QgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iCiAgXSwKICAic2VydmVyRXJyb3JzIjogW10sCiAgInJlcXVlc3RGYWlsdXJlcyI6IFtdCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-465a43e75783b8fb9bca",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "teacher: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13194,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:30:45.034Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkFQSSBOZXR3b3JrIEVycm9yOiB7bWVzc2FnZTogTmV0d29yayBFcnJvciwgYmFzZVVSTDogL2JhY2tlbmQvYXBpL3YxLCB1cmw6IC90ZWFjaGVyL2NsYXNzZXN9IiwKICAgICJGYWlsZWQgdG8gbG9hZCB0ZWFjaGVyIGNsYXNzZXM6IEVycm9yOiBDYW5ub3QgY29ubmVjdCB0byBiYWNrZW5kIHNlcnZlciBhdCAvYmFja2VuZC9hcGkvdjEiLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvcmVzdWx0cz9fcnNjPUZxOFhjNDN2NmpxQVBEVi0gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvZXhhbS1zY2hlZHVsZT9fcnNjPUZxOFhjNDN2NmpxQVBEVi0gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvY2lyY3VsYXJzP19yc2M9RnE4WGM0M3Y2anFBUERWLSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9jYWxlbmRhcj9fcnNjPUZxOFhjNDN2NmpxQVBEVi0gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvcHJvZmlsZT9fcnNjPXhMV2R2UEwxVlRXNGhQS3AgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvZGFzaGJvYXJkP19yc2M9S0lqNldlSWxmX0E3VlF4eSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9zdHVkZW50cz9fcnNjPUZicjRFckRaZlE0Y3FWWlEgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvYXR0ZW5kYW5jZT9fcnNjPXdPQ1BFUWh2QWNtQjU1SXUgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgIkFQSSBOZXR3b3JrIEVycm9yOiB7bWVzc2FnZTogTmV0d29yayBFcnJvciwgYmFzZVVSTDogL2JhY2tlbmQvYXBpL3YxLCB1cmw6IC90ZWFjaGVyL2NsYXNzZXMvMS9hdHRlbmRhbmNlfSIsCiAgICAiRXJyb3I6IENhbm5vdCBjb25uZWN0IHRvIGJhY2tlbmQgc2VydmVyIGF0IC9iYWNrZW5kL2FwaS92MSIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9wcm9maWxlP19yc2M9a0stQXlfMFBydmpQMEo0UyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9kYXNoYm9hcmQ/X3JzYz1BVFFOcldOMUJhQXlGcWVPIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL3N0dWRlbnRzP19yc2M9UzhYbFpkV1dPSmpDOVlhVCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9hdHRlbmRhbmNlP19yc2M9X0tGVVlVY0hhaVlWWHNCLSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9ob21ld29yaz9fcnNjPU5mb2M2d1FDWk1QLXptV3cgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvcmVzdWx0cz9fcnNjPUFVMnVlN1BLNjlBT3BFTkUgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvZXhhbS1zY2hlZHVsZT9fcnNjPVdBN0daS1NNWkpERzF3c18gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvY2lyY3VsYXJzP19yc2M9dnFfWEt3WXpxeTNOUTRqOSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9jYWxlbmRhcj9fcnNjPVpvX1lMTzR1WFlsVkdpaUMgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvaG9tZXdvcms/X3JzYz1OSHA5cWVHbkhhWGtrNDI4IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL3Jlc3VsdHM/X3JzYz1zX19BTktDejJFRWFYMHplIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL2V4YW0tc2NoZWR1bGU/X3JzYz1pZUktcDlxeVhnTGt2VTR5IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL2NpcmN1bGFycz9fcnNjPWxFRGxUSVFLTEJoLUwxblAgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgIkFQSSBOZXR3b3JrIEVycm9yOiB7bWVzc2FnZTogTmV0d29yayBFcnJvciwgYmFzZVVSTDogL2JhY2tlbmQvYXBpL3YxLCB1cmw6IC90ZWFjaGVyL2V4YW0tc2NoZWR1bGV9IiwKICAgICJTY2hlZHVsZSBsb2FkaW5nIGVycm9yOiBFcnJvcjogQ2Fubm90IGNvbm5lY3QgdG8gYmFja2VuZCBzZXJ2ZXIgYXQgL2JhY2tlbmQvYXBpL3YxIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL2Rhc2hib2FyZD9fcnNjPTFSRGFheTk1a0ZKd3dXTzMgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvc3R1ZGVudHM/X3JzYz15OUVwb0xvbWNxbjZqTFM1IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL2F0dGVuZGFuY2U/X3JzYz1yUi10SEdOejRkZlFLekVJIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL2hvbWV3b3JrP19yc2M9ZERmOGU3MUlYRXRtOVN3ViBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9wcm9maWxlP19yc2M9SzB3bXowOXRLNmM1dk1DQSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9kYXNoYm9hcmQ/X3JzYz1mY2J3aWJwQzBqQnE1OVI1IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL3N0dWRlbnRzP19yc2M9dXNRQm9tSzN3MWIzbUJPRyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9hdHRlbmRhbmNlP19yc2M9YktLRUlMdlduSE82VmhDeCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9ob21ld29yaz9fcnNjPUZZMXZSbXFxdmtMWjYzeTYgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvcmVzdWx0cz9fcnNjPWdZNnBLUHFOaWpELW5GUFIgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvZXhhbS1zY2hlZHVsZT9fcnNjPVB2bWkxWGZVR05TQU9PaUIgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3RlYWNoZXIvY2lyY3VsYXJzP19yc2M9b1p0ZjE3b3htODBJOHlSYiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9jYWxlbmRhcj9fcnNjPTlCaVc3ajJZNjhCdWt1UFcgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgIkFQSSBOZXR3b3JrIEVycm9yOiB7bWVzc2FnZTogTmV0d29yayBFcnJvciwgYmFzZVVSTDogL2JhY2tlbmQvYXBpL3YxLCB1cmw6IC90ZWFjaGVyL2NpcmN1bGFyc30iLAogICAgIkNpcmN1bGFyIGVycm9yOiBFcnJvcjogQ2Fubm90IGNvbm5lY3QgdG8gYmFja2VuZCBzZXJ2ZXIgYXQgL2JhY2tlbmQvYXBpL3YxIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC90ZWFjaGVyL2hvbWV3b3JrP19yc2M9MHZxdGVSYXVkSDNDRl9IZiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9yZXN1bHRzP19yc2M9bmljMnBCbU9lV3lNa0tUMCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9leGFtLXNjaGVkdWxlP19yc2M9djQwNTY5UkwtRVJVODJScSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvdGVhY2hlci9jaXJjdWxhcnM/X3JzYz1rY25tdHZpQVVfVVhxTFdPIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIgogIF0sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-d5c2d8ed4b9f6d96a181",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "parent: login, every module page renders without server errors, logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14726,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:30:58.245Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkFQSSBOZXR3b3JrIEVycm9yOiB7bWVzc2FnZTogTmV0d29yayBFcnJvciwgYmFzZVVSTDogL2JhY2tlbmQvYXBpL3YxLCB1cmw6IC9wYXJlbnQvZGFzaGJvYXJkfSIsCiAgICAiUGFyZW50IGRhc2hib2FyZDogRXJyb3I6IENhbm5vdCBjb25uZWN0IHRvIGJhY2tlbmQgc2VydmVyIGF0IC9iYWNrZW5kL2FwaS92MSIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NhbGVuZGFyP19yc2M9VGdNTEtndFpjSEJkVzl3MCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2Rvd25sb2Fkcz9fcnNjPVRnTUxLZ3RaY0hCZFc5dzAgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9wcm9maWxlP19yc2M9VGdNTEtndFpjSEJkVzl3MCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2Rhc2hib2FyZD9fcnNjPU5zUnpEUktqaDkzS20xSU4gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9ob21ld29yaz9zdHVkZW50PTEmX3JzYz15M1ZkZ0VMUjFadHpOck9WIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvcmVzdWx0cz9zdHVkZW50PTEmX3JzYz1HX0t3c25rWUFsV0VUV0JSIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvZGFzaGJvYXJkP19yc2M9clZfMXRXYXFZRVBfVmY4UiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NoaWxkcmVuP19yc2M9cTdjcGlkRGI0c0ZsNzdtOCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NoaWxkcmVuP19yc2M9ZHJMNTk1dXJBTjRNdWdPciBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2F0dGVuZGFuY2U/X3JzYz1DN1JIb0pQc25QUnZ0ME5yIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvaG9tZXdvcms/X3JzYz1XRGxTUFZ1emVaaXdfNmF3IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvcmVzdWx0cz9fcnNjPVpiOHhadlk5azVWa3Z2WnggZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9kb3dubG9hZHM/X3JzYz1WbTdaNjM0U2N0THdnNy01IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvcHJvZmlsZT9fcnNjPVZtN1o2MzRTY3RMd2c3LTUgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9kYXNoYm9hcmQ/X3JzYz12MElQdFV4dnhmcUlhYkhIIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvY2hpbGRyZW4/X3JzYz1VWjFEQ3FaeDNIcE5hOV8wIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvY2hpbGRyZW4/X3JzYz15UDFUeE81d1NnQjRpUWcwIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvYXR0ZW5kYW5jZT9fcnNjPVVPZm5WYVF4enowQ1ktMWggZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9ob21ld29yaz9fcnNjPTNuY0RpRnF4QWEtZ1U2S0kgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9yZXN1bHRzP19yc2M9T3RLTVpHVHNlSmVtMVdhTyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NoaWxkcmVuP19yc2M9MTRvQ0YxRDR4ZlhlSmdobyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2F0dGVuZGFuY2U/X3JzYz15N3BjYmNoLVNrYTF0WVlqIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvaG9tZXdvcms/X3JzYz1xZktYblBqNmlzMllxVm9vIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvcmVzdWx0cz9fcnNjPXpVVElwbmdjZm4tV0ltRUkgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9leGFtLXNjaGVkdWxlP19yc2M9ck9Fd0I2QWJQcHlma01GTCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NpcmN1bGFycz9fcnNjPTk3RUpkSkRLZnV0NmJYaVcgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9mZWVzP19yc2M9djVoNnM4Q01DNm5JTldXeCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NhbGVuZGFyP19yc2M9aFVDUkJSdWZ2Z1ZaSVg3VyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2Rvd25sb2Fkcz9fcnNjPXc1bzlINm0xSC1fVmdheG8gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9wcm9maWxlP19yc2M9RnlfSklLZFhWQ3Jmc2ZlVSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L3Jlc3VsdHM/X3JzYz10TjJubUYwYzg2dERZTXMtIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvZXhhbS1zY2hlZHVsZT9fcnNjPWx3NzZLTFNuWDJMS3A0LVYgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9jaXJjdWxhcnM/X3JzYz1xZmNra3FGMEFUOEh3a0l2IGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvZmVlcz9fcnNjPVFmekJDZnBFZFltcTNIcDYgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9jaGlsZHJlbj9fcnNjPUZqc2Y4dVJQeW01b1dyWWMgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9hdHRlbmRhbmNlP19yc2M9QVZxRUw1SFMzLWZnWE1LVSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2hvbWV3b3JrP19yc2M9TDVuOE5aRFVFUFpIbEVBUCBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L3Jlc3VsdHM/X3JzYz1kQ3JhMzQ2N09qcWRoQlpnIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvY2hpbGRyZW4/X3JzYz1KRXluMWVYZ0hsVHZocjVCIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJwYWdlZXJyb3I6IC8xMjcuMC4wLjE6MzEwMC9wYXJlbnQvYXR0ZW5kYW5jZT9fcnNjPVFJRFlPMHhTems2RVp2N2cgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9ob21ld29yaz9fcnNjPXlqZTFxcmZvbnFnN25TNUsgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9yZXN1bHRzP19yc2M9R0hIVmljdjBxRXRBWHVuWSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2V4YW0tc2NoZWR1bGU/X3JzYz0tYnNrVWlEY2pyZGZBcDFhIGR1ZSB0byBhY2Nlc3MgY29udHJvbCBjaGVja3MuIiwKICAgICJBUEkgTmV0d29yayBFcnJvcjoge21lc3NhZ2U6IE5ldHdvcmsgRXJyb3IsIGJhc2VVUkw6IC9iYWNrZW5kL2FwaS92MSwgdXJsOiAvcGFyZW50L2Rvd25sb2FkLWZvcm1zfSIsCiAgICAiRG93bmxvYWQgZm9ybXM6IEVycm9yOiBDYW5ub3QgY29ubmVjdCB0byBiYWNrZW5kIHNlcnZlciBhdCAvYmFja2VuZC9hcGkvdjEiLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9leGFtLXNjaGVkdWxlP19yc2M9MGt4SGhzRjJXc0lJc2N5NyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NpcmN1bGFycz9fcnNjPUs5QzZ4Y0ZEZHJmYWdka18gZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9mZWVzP19yc2M9RklneGMwZkROVGxhQnJmcSBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2NhbGVuZGFyP19yc2M9QWU5YzRoNjJuY0VKbUlhTiBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIsCiAgICAicGFnZWVycm9yOiAvMTI3LjAuMC4xOjMxMDAvcGFyZW50L2Rvd25sb2Fkcz9fcnNjPTl5OVdxWkpRNXkzRF9zOWsgZHVlIHRvIGFjY2VzcyBjb250cm9sIGNoZWNrcy4iLAogICAgInBhZ2VlcnJvcjogLzEyNy4wLjAuMTozMTAwL3BhcmVudC9wcm9maWxlP19yc2M9YWk3RnVyUXRPVExxYVlQYyBkdWUgdG8gYWNjZXNzIGNvbnRyb2wgY2hlY2tzLiIKICBdLAogICJzZXJ2ZXJFcnJvcnMiOiBbXSwKICAicmVxdWVzdEZhaWx1cmVzIjogW10KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-9eceb2d2fc7a61d18ed5",
+          "file": "cross-browser.spec.js",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "invalid credentials show an error and stay on /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3443,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:12.988Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMSAoVW5hdXRob3JpemVkKSIsCiAgICAiQVBJIEVycm9yOiB7c3RhdHVzOiA0MDEsIGRhdGE6IHVuZGVmaW5lZCwgdXJsOiAvYXV0aC9sb2dpbn0iLAogICAgIkxvZ2luIGVycm9yOiBBeGlvc0Vycm9yOiBSZXF1ZXN0IGZhaWxlZCB3aXRoIHN0YXR1cyBjb2RlIDQwMSIKICBdLAogICJzZXJ2ZXJFcnJvcnMiOiBbXSwKICAicmVxdWVzdEZhaWx1cmVzIjogW10KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-d84966e466ac1d1c6904",
+          "file": "cross-browser.spec.js",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "expired/garbage token is rejected and user returns to /login",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5680,
+                  "error": {
+                    "message": "Error: page.waitForURL: Frame load interrupted\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+                    "stack": "Error: page.waitForURL: Frame load interrupted\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================\n    at C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e\\cross-browser.spec.js:69:14",
+                    "location": {
+                      "file": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e\\cross-browser.spec.js",
+                      "column": 14,
+                      "line": 69
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 67 |\u001b[39m   \u001b[90m// the app may redirect before goto settles; an interrupted navigation is the expected outcome\u001b[39m\n \u001b[90m 68 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m\"/parent/fees\"\u001b[39m)\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m((e) \u001b[33m=>\u001b[39m { \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39m\u001b[35m/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/\u001b[39m\u001b[33m.\u001b[39mtest(e\u001b[33m.\u001b[39mmessage)) \u001b[36mthrow\u001b[39m e\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 69 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/\\/login/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m30\u001b[39m_000 })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 70 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 71 |\u001b[39m\n \u001b[90m 72 |\u001b[39m test(\u001b[32m\"unauthenticated deep link redirects to /login\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e\\cross-browser.spec.js",
+                        "column": 14,
+                        "line": 69
+                      },
+                      "message": "Error: page.waitForURL: Frame load interrupted\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================\n\n  67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome\n  68 |   await page.goto(\"/parent/fees\").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });\n> 69 |   await page.waitForURL(/\\/login/, { timeout: 30_000 });\n     |              ^\n  70 | });\n  71 |\n  72 | test(\"unauthenticated deep link redirects to /login\", async ({ page }) => {\n    at C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e\\cross-browser.spec.js:69:14"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:16.452Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts\\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMSAoVW5hdXRob3JpemVkKSIsCiAgICAiQVBJIEVycm9yOiB7c3RhdHVzOiA0MDEsIGRhdGE6IHVuZGVmaW5lZCwgdXJsOiAvYXV0aC9tZX0iLAogICAgIkF1dGhlbnRpY2F0aW9uIGVycm9yOiBBeGlvc0Vycm9yOiBSZXF1ZXN0IGZhaWxlZCB3aXRoIHN0YXR1cyBjb2RlIDQwMSIsCiAgICAiRmFpbGVkIHRvIGZldGNoIFJTQyBwYXlsb2FkIGZvciBodHRwOi8vMTI3LjAuMC4xOjMxMDAvbG9naW4uIEZhbGxpbmcgYmFjayB0byBicm93c2VyIG5hdmlnYXRpb24uIFR5cGVFcnJvcjogTG9hZCBmYWlsZWQiCiAgXSwKICAic2VydmVyRXJyb3JzIjogW10sCiAgInJlcXVlc3RGYWlsdXJlcyI6IFsKICAgICJGcmFtZSBsb2FkIGludGVycnVwdGVkIGh0dHA6Ly8xMjcuMC4wLjE6MzEwMC9sb2dpbj9zZXNzaW9uPWV4cGlyZWQiCiAgXQp9"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts\\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts\\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\evidence\\playwright-artifacts\\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Lap1623\\rosary-frontend\\qa-reports\\full-regression\\suites\\e2e\\cross-browser.spec.js",
+                    "column": 14,
+                    "line": 69
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-a930cd610b62675c1681",
+          "file": "cross-browser.spec.js",
+          "line": 60,
+          "column": 1
+        },
+        {
+          "title": "unauthenticated deep link redirects to /login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3116,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:23.276Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-c6dcde143ad7d98a54bb",
+          "file": "cross-browser.spec.js",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "forgot-password link leads to a usable recovery path",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "page-text",
+                  "description": "ROSARY SCHOOL\n\nForgot your password?\n\nPasswords can't be reset online. The school office can set a new one for you.\n\n1\nContact the school office\n\nVisit or call the office, and ask for a Rosary School "
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2052,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:26.516Z",
+                  "annotations": [
+                    {
+                      "type": "page-text",
+                      "description": "ROSARY SCHOOL\n\nForgot your password?\n\nPasswords can't be reset online. The school office can set a new one for you.\n\n1\nContact the school office\n\nVisit or call the office, and ask for a Rosary School "
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a799908c19a4c7fca37b-35887394a40f76ce0e38",
+          "file": "cross-browser.spec.js",
+          "line": 79,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "flows.spec.js",
+      "file": "flows.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Flow 1: admin admits student via UI -> generated parent login sees only that child",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4686,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:40.015Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-6305e40e388ca59971f0",
+          "file": "flows.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "Flow 2: teacher sees assigned class and only its students",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "BLOCKED-ENV",
+                  "description": "Admin UI class assignment calls POST /admin/teachers/{id}/classes which uses MySQL-only `<=>`; not executable on the SQLite E2E backend."
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2453,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:44.723Z",
+                  "annotations": [
+                    {
+                      "type": "BLOCKED-ENV",
+                      "description": "Admin UI class assignment calls POST /admin/teachers/{id}/classes which uses MySQL-only `<=>`; not executable on the SQLite E2E backend."
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-ba70a213bc76485c2272",
+          "file": "flows.spec.js",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "Flow 3: teacher marks ABSENT -> parent attendance shows it, other family does not",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2934,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:47.200Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-5688cfd76999253db141",
+          "file": "flows.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "Flow 4: homework created by teacher UI is visible to the right parent only",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10012,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:28:50.174Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-fbfb2597210096542459",
+          "file": "flows.spec.js",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "Flow 5: marks -> admin publishes -> parent sees result; unpublished hidden",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3103,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:00.208Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-c4acdc225c6150cad16a",
+          "file": "flows.spec.js",
+          "line": 83,
+          "column": 1
+        },
+        {
+          "title": "Flow 6: admin publishes PARENT circular via UI -> parent sees, teacher does not",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8184,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:03.331Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-8e29918eddb023b21af2",
+          "file": "flows.spec.js",
+          "line": 104,
+          "column": 1
+        },
+        {
+          "title": "Flow 7: admin fee + partial payment -> parent fees page shows status",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2419,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:11.543Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-f8dcd8e31fa5faf73e3d",
+          "file": "flows.spec.js",
+          "line": 129,
+          "column": 1
+        },
+        {
+          "title": "Notification bell: admin announcement reaches parent and read state updates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2432,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:13.983Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-ff199be980d15a40994a",
+          "file": "flows.spec.js",
+          "line": 147,
+          "column": 1
+        },
+        {
+          "title": "Link integrity: every in-app link on each portal's dashboard and nav resolves (no 404)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4885,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:29:16.444Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50593df043d465c1094d-633a280a8eef98df7e1d",
+          "file": "flows.spec.js",
+          "line": 167,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "responsive.spec.js",
+      "file": "responsive.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "login page fits viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "vp-375x812",
+              "projectName": "vp-375x812",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 767,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:29.452Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-de606c4f3a5e38cd3a03",
+          "file": "responsive.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "admin portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-375x812",
+              "projectName": "vp-375x812",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3617,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:30.411Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-24614c3fb5cf33cd24d5",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "teacher portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-375x812",
+              "projectName": "vp-375x812",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3325,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:34.053Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-394522ff38011d6b9190",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "parent portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-375x812",
+              "projectName": "vp-375x812",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3269,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:37.399Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-b34daf5bf2fd50dec786",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "login page fits viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "vp-390x844",
+              "projectName": "vp-390x844",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 939,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:41.763Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-fe1e5d949f5a56e3e395",
+          "file": "responsive.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "admin portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-390x844",
+              "projectName": "vp-390x844",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4342,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:42.874Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-2dd55a2abae3b586d3bd",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "teacher portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-390x844",
+              "projectName": "vp-390x844",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2947,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:47.236Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-fbda4741e3838b58668b",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "parent portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-390x844",
+              "projectName": "vp-390x844",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3171,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:50.203Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-b54beb48e23e7a42046c",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "login page fits viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "vp-768x1024",
+              "projectName": "vp-768x1024",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 801,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:54.436Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-9515205e6822b02b55d6",
+          "file": "responsive.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "admin portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-768x1024",
+              "projectName": "vp-768x1024",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4103,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:55.435Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-d468e8409bab63e93a62",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "teacher portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-768x1024",
+              "projectName": "vp-768x1024",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3236,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:31:59.562Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-5450863407f768ceb303",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "parent portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-768x1024",
+              "projectName": "vp-768x1024",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3473,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:02.817Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-30f4a4dd0f3fad779501",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "login page fits viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "vp-1024x768",
+              "projectName": "vp-1024x768",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1121,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:07.241Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-00c8764528e8f6d680c9",
+          "file": "responsive.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "admin portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1024x768",
+              "projectName": "vp-1024x768",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4454,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:08.558Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-e277f25d95c0098aea10",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "teacher portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1024x768",
+              "projectName": "vp-1024x768",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3176,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:13.033Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-246faa5bd0e5ba2bfae6",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "parent portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1024x768",
+              "projectName": "vp-1024x768",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3451,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:16.227Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-9dc52df0c38e2a488728",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "login page fits viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "vp-1440x900",
+              "projectName": "vp-1440x900",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1181,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:20.743Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-5d75c8a569d17e97615e",
+          "file": "responsive.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "admin portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1440x900",
+              "projectName": "vp-1440x900",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4070,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:22.098Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-b843f75ba1fe3eed1f2b",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "teacher portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1440x900",
+              "projectName": "vp-1440x900",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2904,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:26.191Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-7e10aba9a817e0da8c40",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "parent portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1440x900",
+              "projectName": "vp-1440x900",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3483,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:29.111Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-639b26bdabb4dbf2b834",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "login page fits viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "vp-1920x1080",
+              "projectName": "vp-1920x1080",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1172,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:33.519Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-c4f81a31a4c60330da5e",
+          "file": "responsive.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "admin portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1920x1080",
+              "projectName": "vp-1920x1080",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4451,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:34.901Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-6317f178e22b6a47b911",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "teacher portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1920x1080",
+              "projectName": "vp-1920x1080",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3300,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:39.375Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-15bfeae349e9457e9d53",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "parent portal pages: no overflow, navigation reachable, a11y basics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "a11y",
+                  "description": "{}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "vp-1920x1080",
+              "projectName": "vp-1920x1080",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3813,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:32:42.690Z",
+                  "annotations": [
+                    {
+                      "type": "a11y",
+                      "description": "{}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "a11y.json",
+                      "contentType": "application/json",
+                      "body": "e30="
+                    },
+                    {
+                      "name": "monitor.json",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb25zb2xlRXJyb3JzIjogW10sCiAgInNlcnZlckVycm9ycyI6IFtdLAogICJyZXF1ZXN0RmFpbHVyZXMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-e80065ec6eb49f08797f",
+          "file": "responsive.spec.js",
+          "line": 48,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-15T05:27:59.417Z",
+    "duration": 288078.886,
+    "expected": 53,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

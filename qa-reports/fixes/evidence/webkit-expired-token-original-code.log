@@ -1,0 +1,565 @@
+
+Running 25 tests using 1 worker
+
+  ok  1 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.4s)
+  x   2 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.6s)
+  x   3 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.4s)
+  x   4 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.7s)
+  x   5 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.5s)
+  ok  6 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.8s)
+  x   7 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.5s)
+  x   8 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.7s)
+  x   9 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.4s)
+  x  10 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.4s)
+  ok 11 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.7s)
+  x  12 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.5s)
+  ok 13 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (8.2s)
+  ok 14 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.7s)
+  x  15 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.7s)
+  x  16 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.4s)
+  x  17 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.9s)
+  ok 18 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.2s)
+  ok 19 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.3s)
+  ok 20 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.4s)
+  x  21 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.9s)
+  x  22 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.8s)
+  x  23 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (6.3s)
+  ok 24 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.1s)
+  ok 25 [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (7.3s)
+
+
+  1) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat1\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat2\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat2\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat2\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat2\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat3\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat3\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat3\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat3\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat3\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat4\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat4\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat4\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat4\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat4\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat6\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat6\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat6\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat6\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat6\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat7\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat7\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat7\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat7\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat7\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat8\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat8\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat8\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat8\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat8\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat9\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat9\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat9\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat9\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat9\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat11\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat11\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat11\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat11\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat11\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat14\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat14\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat14\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat14\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat14\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat15\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat15\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat15\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat15\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat15\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+      navigated to "http://127.0.0.1:3100/parent/fees"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat16\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat16\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat16\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat16\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat16\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat20\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat20\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat20\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat20\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat20\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat21\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat21\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat21\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat21\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat21\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+
+    Error: page.waitForURL: Frame load interrupted
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      67 |   // the app may redirect before goto settles; an interrupted navigation is the expected outcome
+      68 |   await page.goto("/parent/fees").catch((e) => { if (!/interrupted|ERR_ABORTED|NS_BINDING_ABORTED/.test(e.message)) throw e; });
+    > 69 |   await page.waitForURL(/\/login/, { timeout: 30_000 });
+         |              ^
+      70 | });
+      71 |
+      72 | test("unauthenticated deep link redirects to /login", async ({ page }) => {
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\cross-browser.spec.js:69:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat22\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat22\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat22\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat22\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\fixes\evidence\rerun\playwright-artifacts\cross-browser-expired-garb-1b1fa-d-and-user-returns-to-login-webkit-repeat22\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15 failed
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+    [webkit] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login 
+  10 passed (3.8m)

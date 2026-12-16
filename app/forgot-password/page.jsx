@@ -1,74 +1,16 @@
-import Link from "next/link";
-import { KeyRound } from "lucide-react";
+"use client";
 
-// There is no self-service password reset. Only a school admin can set a new
-// password, so this page explains how to ask for one.
-const STEPS = [
-  {
-    title: "Contact the school office",
-    text: "Visit or call the office, and ask for a Rosary School Portal password reset.",
-  },
-  {
-    title: "Share your login ID",
-    text: "Parents: your child's admission number. Teachers: your employee ID. Admins: your username, given to another school admin.",
-  },
-  {
-    title: "Sign in with your new password",
-    text: "Once the office confirms who you are, a school admin will set a new password for you.",
-  },
-];
+import Link from "next/link";
+import { useState } from "react";
+import { KeyRound, Loader2, MailCheck } from "lucide-react";
+import { requestPasswordReset } from "@/services/authService";
 
 export default function ForgotPasswordPage() {
-  return (
-    <main className="flex min-h-screen items-center justify-center bg-[#F3F7FE] px-4 py-10">
-      <section className="w-full max-w-lg rounded-3xl border border-[#D9E7F7] bg-white p-6 shadow-xl sm:p-9">
-        <div className="text-center">
-          <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#EAF4FF] text-[#0075FF]">
-            <KeyRound size={32} aria-hidden="true" />
-          </div>
-          <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-[#0075FF]">
-            Rosary School
-          </p>
-          <h1 className="mt-2 text-2xl font-bold text-[#0B3A67]">
-            Forgot your password?
-          </h1>
-          <p className="mt-4 text-sm leading-6 text-slate-600">
-            Passwords can&apos;t be reset online. The school office can set a new
-            one for you.
-          </p>
-        </div>
-
-        <ol className="mt-6 space-y-4">
-          {STEPS.map((step, index) => (
-            <li key={step.title} className="flex gap-3">
-              <span
-                aria-hidden="true"
-                className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#EAF4FF] text-sm font-bold text-[#0075FF]"
-              >
-                {index + 1}
-              </span>
-              <div>
-                <h2 className="text-sm font-semibold text-[#0B3A67]">{step.title}</h2>
-                <p className="mt-1 text-sm leading-6 text-slate-600">{step.text}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-
-        <p className="mt-6 rounded-xl bg-[#F3F7FE] px-4 py-3 text-sm leading-6 text-slate-600">
-          The school will never ask for your current password. Don&apos;t share it
-          by email or message.
-        </p>
-
-        <div className="mt-6 text-center">
-          <Link
-            href="/login"
-            className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#0B3A67] px-5 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0075FF]"
-          >
-            Back to login
-          </Link>
-        </div>
-      </section>
-    </main>
-  );
+  const [form, setForm] = useState({ identifier: "", role: "PARENT" });
+  const [loading, setLoading] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState("");
+  async function submit(event) { event.preventDefault(); setLoading(true); setError(""); try { await requestPasswordReset(form); setSubmitted(true); } catch { setError("We could not submit your request. Please try again."); } finally { setLoading(false); } }
+  const labels = { PARENT: "Admission number", TEACHER: "Employee ID, username, or email", ADMIN: "Username or email" };
+  return <main className="flex min-h-screen items-center justify-center bg-[#F3F7FE] px-4 py-10"><section className="w-full max-w-lg rounded-3xl border border-[#D9E7F7] bg-white p-6 shadow-xl sm:p-9"><div className="text-center"><div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#EAF4FF] text-[#0075FF]">{submitted ? <MailCheck size={32} /> : <KeyRound size={32} />}</div><p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-[#0075FF]">Rosary School</p><h1 className="mt-2 text-2xl font-bold text-[#0B3A67]">{submitted ? "Check your email" : "Forgot your password?"}</h1></div>{submitted ? <><p className="mt-4 text-center text-sm leading-6 text-slate-600">If an eligible account exists, a one-time reset link will arrive shortly. Check spam as well.</p><p className="mt-5 rounded-xl bg-[#F3F7FE] px-4 py-3 text-sm leading-6 text-slate-600">No verified recovery email? Please contact the school office for assisted recovery.</p></> : <form className="mt-6 space-y-5" onSubmit={submit}><p className="text-sm leading-6 text-slate-600">Use the account identifier you normally use to sign in. We only send reset links to verified recovery email addresses.</p><fieldset><legend className="mb-2 text-sm font-semibold text-[#0B3A67]">Account type</legend><div className="grid grid-cols-3 gap-2">{Object.keys(labels).map((role) => <button key={role} type="button" onClick={() => setForm({ ...form, role })} className={`rounded-xl border px-2 py-3 text-xs font-semibold ${form.role === role ? "border-[#0075FF] bg-[#EAF4FF] text-[#0075FF]" : "border-slate-200 text-slate-600"}`}>{role[0] + role.slice(1).toLowerCase()}</button>)}</div></fieldset><label className="block text-sm font-semibold text-[#0B3A67]">{labels[form.role]}<input required value={form.identifier} onChange={(e) => setForm({ ...form, identifier: e.target.value })} className="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-800 outline-none focus:border-[#0075FF] focus:ring-4 focus:ring-[#0075FF]/10" autoComplete="username" /></label>{error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>}<button disabled={loading} className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#0075FF] px-5 font-bold text-white disabled:opacity-60">{loading && <Loader2 size={18} className="animate-spin" />}{loading ? "SENDING..." : "SEND RESET LINK"}</button></form>}<div className="mt-6 text-center"><Link href="/login" className="text-sm font-semibold text-[#0075FF] hover:text-[#005FCC]">Back to login</Link></div></section></main>;
 }

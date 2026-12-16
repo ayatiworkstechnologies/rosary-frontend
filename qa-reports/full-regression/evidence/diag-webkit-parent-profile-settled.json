@@ -1,0 +1,82 @@
+[
+ {
+  "run": 0,
+  "finalUrl": "http://127.0.0.1:3100/parent/profile",
+  "log": [
+   "200 POST /api/v1/auth/login auth=false",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/children auth=true",
+   "200 GET /api/v1/parent/dashboard?student_id=1 auth=true",
+   "---- goto /parent/profile",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/profile auth=true",
+   "200 GET /api/v1/parent/email-preferences auth=true"
+  ]
+ },
+ {
+  "run": 1,
+  "finalUrl": "http://127.0.0.1:3100/parent/profile",
+  "log": [
+   "200 POST /api/v1/auth/login auth=false",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/children auth=true",
+   "200 GET /api/v1/parent/dashboard?student_id=1 auth=true",
+   "---- goto /parent/profile",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/profile auth=true",
+   "200 GET /api/v1/parent/email-preferences auth=true"
+  ]
+ },
+ {
+  "run": 2,
+  "finalUrl": "http://127.0.0.1:3100/parent/profile",
+  "log": [
+   "200 POST /api/v1/auth/login auth=false",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/children auth=true",
+   "200 GET /api/v1/parent/dashboard?student_id=1 auth=true",
+   "---- goto /parent/profile",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/profile auth=true",
+   "200 GET /api/v1/parent/email-preferences auth=true"
+  ]
+ },
+ {
+  "run": 3,
+  "finalUrl": "http://127.0.0.1:3100/parent/profile",
+  "log": [
+   "200 POST /api/v1/auth/login auth=false",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/children auth=true",
+   "200 GET /api/v1/parent/dashboard?student_id=1 auth=true",
+   "---- goto /parent/profile",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/profile auth=true",
+   "200 GET /api/v1/parent/email-preferences auth=true"
+  ]
+ },
+ {
+  "run": 4,
+  "finalUrl": "http://127.0.0.1:3100/parent/profile",
+  "log": [
+   "200 POST /api/v1/auth/login auth=false",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/children auth=true",
+   "200 GET /api/v1/parent/dashboard?student_id=1 auth=true",
+   "---- goto /parent/profile",
+   "200 GET /api/v1/auth/me auth=true",
+   "200 GET /notifications/unread-count auth=true",
+   "200 GET /api/v1/parent/profile auth=true",
+   "200 GET /api/v1/parent/email-preferences auth=true"
+  ]
+ }
+]

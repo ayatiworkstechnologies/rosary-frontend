@@ -1,0 +1,48 @@
+
+Running 4 tests using 1 worker
+
+  ✓  1 [chromium] › qa-reports\full-regression\suites\e2e\cross-browser.spec.js:60:1 › expired/garbage token is rejected and user returns to /login (2.1s)
+  ✘  2 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:83:1 › Flow 5: marks -> admin publishes -> parent sees result; unpublished hidden (1.1s)
+  ✓  3 [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:104:1 › Flow 6: admin publishes PARENT circular via UI -> parent sees, teacher does not (7.8s)
+  ✓  4 [vp-1024x768] › qa-reports\full-regression\suites\e2e\responsive.spec.js:48:3 › admin portal pages: no overflow, navigation reachable, a11y basics (4.7s)
+
+
+  1) [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:83:1 › Flow 5: marks -> admin publishes -> parent sees result; unpublished hidden 
+
+    Error: {"detail":"Results for this examination are already published. Ask the administrator to unpublish the results before editing."}
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 300
+    Received:   409
+
+      89 |     results: [{ student_id: acc.student1_id, max_marks: 100, obtained_marks: 73 }],
+      90 |   });
+    > 91 |   expect(s.status(), await s.text()).toBeLessThan(300);
+         |                                      ^
+      92 |   const p = await api(request, "parent");
+      93 |   const pre = await p.get(`/api/v1/parent/children/${acc.student1_id}/results?exam_id=${acc.exam2_id}`);
+      94 |   expect(await pre.text()).not.toContain("73");
+        at C:\Users\Lap1623\rosary-frontend\qa-reports\full-regression\suites\e2e\flows.spec.js:91:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\flows-Flow-5-marks---admin-b9c78-s-result-unpublished-hidden-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\flows-Flow-5-marks---admin-b9c78-s-result-unpublished-hidden-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: qa-reports\full-regression\evidence\playwright-artifacts\flows-Flow-5-marks---admin-b9c78-s-result-unpublished-hidden-chromium\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa-reports\full-regression\evidence\playwright-artifacts\flows-Flow-5-marks---admin-b9c78-s-result-unpublished-hidden-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa-reports\full-regression\evidence\playwright-artifacts\flows-Flow-5-marks---admin-b9c78-s-result-unpublished-hidden-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › qa-reports\full-regression\suites\e2e\flows.spec.js:83:1 › Flow 5: marks -> admin publishes -> parent sees result; unpublished hidden 
+  3 passed (22.3s)
